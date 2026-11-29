@@ -1,0 +1,12 @@
+<!doctype html><html><head><style>
+html,body{margin:0;background:#000;overflow:hidden}#wrap{position:relative;width:1080px;height:1920px;overflow:hidden}canvas{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#bg{transform:scale(1.02)}#fg{filter:drop-shadow(0 0 0 transparent)}
+#grade{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,rgba(255,230,180,.08) 0%,rgba(0,0,0,0) 50%,rgba(20,10,0,.42) 100%);pointer-events:none}
+#ov{position:absolute;inset:0;font-family:Poppins,Arial,sans-serif}
+.tag{position:absolute;background:#fff;border:7px solid #141010;border-radius:22px;padding:12px 30px;font-weight:800;font-size:54px;color:#141010;white-space:nowrap;box-shadow:0 10px 0 rgba(0,0,0,.35)}
+.pbtn{padding:18px 30px;border-radius:40px;color:#fff;font-weight:800;font-size:40px;border:6px solid #141010}.tag.green{background:#3ad86a}.tag.blue{background:#3a8ae8;color:#fff}.tag.red{background:#e8342e;color:#fff}.tag.yel{background:#ffd23a}
+</style></head><body><svg width="0" height="0" style="position:absolute"><defs>
+<filter id="mb0"><feGaussianBlur stdDeviation="0 0"/></filter><filter id="mb1"><feGaussianBlur stdDeviation="8 0"/></filter><filter id="mb2"><feGaussianBlur stdDeviation="16 0"/></filter><filter id="mb3"><feGaussianBlur stdDeviation="26 0"/></filter><filter id="mb4"><feGaussianBlur stdDeviation="36 0"/></filter><filter id="mb5"><feGaussianBlur stdDeviation="48 0"/></filter><filter id="mb6"><feGaussianBlur stdDeviation="60 0"/></filter></defs></svg>
+<div id="wrap"><canvas id="bg" width="1080" height="1920"></canvas><canvas id="fg" width="1080" height="1920"></canvas><div id="grade"></div><div id="ov"></div></div>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<script type="module" src="engine2.js"></script></body></html>
