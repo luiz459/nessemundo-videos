@@ -34,3 +34,6 @@ PRIMO2=dict(hair='long',hairColor='#3a2014',shirt='#a04aff',buttons=False,belt=F
 PRIMO3=dict(hair='spiky',hairColor='#1a120e',shirt='#f07a3a',pants='#2b3f6b',scale=0.84)
 CHEFA=dict(hair='bun',hairColor='#2a1a14',glasses=True,shirt='#2a2a34',tie='#e8342e',pants='#2a2a34',scale=0.97)
 MAE_J=dict(hair='bun',hairColor='#9a9a9a',shirt='#6aa8e8',apron='#fff3d0',buttons=False,belt=False,pants='#4a7ab8',scale=0.92)
+BRUNO=dict(hair='short',hairColor='#6a4020',sideburns=True,shirt='#3a7a6a',buttons=False,belt=False,pants='#2a2a34',scale=0.94)
+GUS=dict(hair='short',hairColor='#1a120e',hat='cap',hatColor='#f07a2a',shirt='#f0f0f0',stripes='#e8342e',buttons=False,pants='#2b3f6b',scale=0.93)
+PEDRO=dict(hair='bald',hairColor='#5a3420',glasses=True,mustache='walrus',mustacheColor='#5a3420',shirt='#8ab848',pocket=True,pants='#3a3a3a',scale=0.97)
