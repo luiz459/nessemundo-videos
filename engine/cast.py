@@ -22,3 +22,6 @@ PASS2=dict(hair='bald',hairColor='#ddd',mustache='walrus',mustacheColor='#ddd',s
 RAFA=dict(hair='short',hairColor='#1a120e',skin='#e8c8a4',shirt='#e8a040',buttons=False,belt=False,pants='#2b3f6b',scale=0.92)
 ATEND=dict(hair='bun',hairColor='#5a3420',headset=True,shirt='#2a5ab8',tie='#e8c040',pants='#2a2a40',scale=0.95)
 CIDA=dict(hair='bun',hairColor='#eeeeee',glasses=True,shirt='#b87ad8',buttons=False,belt=False,pants='#9a5ab8',scale=0.84)
+DIEGO=dict(hair='short',hairColor='#1a120e',hat='cap',hatColor='#e8342e',shirt='#2a2a34',buttons=False,belt=False,pants='#6a6a7a',scale=0.93)
+LIA=dict(hair='long',hairColor='#e8b850',shirt='#3ab8a8',buttons=False,belt=False,pants='#e8e0d0',scale=0.9)
+VEND=dict(hair='short',hairColor='#5a3420',hat='cap',hatColor='#2ab86a',glasses=True,shirt='#2ab86a',pocket=True,pants='#2a2a34',scale=0.95)

@@ -56,8 +56,8 @@ function hat(c, x, y, R, ch) {
     const by = y - R * 0.72; c.fillStyle = '#ffd23a'; c.beginPath(); c.moveTo(x - R * 0.62, by + R * 0.2); c.lineTo(x - R * 0.7, by - R * 0.42); c.lineTo(x - R * 0.35, by - R * 0.12); c.lineTo(x, by - R * 0.55); c.lineTo(x + R * 0.35, by - R * 0.12); c.lineTo(x + R * 0.7, by - R * 0.42); c.lineTo(x + R * 0.62, by + R * 0.2); c.closePath(); c.fill(); c.lineWidth = OW; c.strokeStyle = BLK; c.stroke();
     for (const [dx, col] of [[-0.35, '#e8342e'], [0, '#3a8ae8'], [0.35, '#2ab86a']]) { c.fillStyle = col; c.beginPath(); c.arc(x + dx * R, by + R * 0.04, R * 0.08, 0, 7); c.fill(); c.lineWidth = 5; c.stroke(); }
   } else if (ch.hat === 'cap') {
-    c.fillStyle = col; c.beginPath(); c.arc(x, y - R * 0.25, R * 0.98, Math.PI * 1.02, Math.PI * 1.98); c.closePath(); c.fill(); c.lineWidth = OW; c.strokeStyle = BLK; c.stroke();
-    c.beginPath(); c.ellipse(x + R * 0.55, y - R * 0.28, R * 0.75, R * 0.14, 0, 0, 7); c.fill(); c.stroke();
+    c.fillStyle = col; c.beginPath(); c.arc(x, y - R * 0.4, R * 0.98, Math.PI * 1.02, Math.PI * 1.98); c.closePath(); c.fill(); c.lineWidth = OW; c.strokeStyle = BLK; c.stroke();
+    c.beginPath(); c.ellipse(x + R * 0.55, y - R * 0.43, R * 0.75, R * 0.13, 0, 0, 7); c.fill(); c.stroke();
   }
 }
 export function drawChar(c, ch, s) {
