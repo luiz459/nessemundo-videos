@@ -78,14 +78,33 @@ function office(grp) {
   for (let i = -1; i <= 1; i++) { const p = new THREE.Mesh(new THREE.PlaneGeometry(3, 0.4), new THREE.MeshBasicMaterial({ color: '#ffffff' })); p.rotation.x = Math.PI / 2; p.position.set(i * 4, 7.45, -2); grp.add(p); }
   const lamp = new THREE.PointLight('#ffffff', 40, 26); lamp.position.set(0, 6.8, 0); grp.add(lamp);
 }
+function bus(grp, o) {
+  const wall = std('#e8e4dc'); const fl = new THREE.Mesh(new THREE.PlaneGeometry(6, 30), std('#5a5a64')); fl.rotation.x = -Math.PI / 2; fl.receiveShadow = true; grp.add(fl);
+  for (const s of [-1, 1]) { const w = new THREE.Mesh(new THREE.PlaneGeometry(30, 1.6), wall); w.position.set(s * 2.6, 0.8, -8); w.rotation.y = -s * Math.PI / 2; grp.add(w); const top = new THREE.Mesh(new THREE.PlaneGeometry(30, 1.2), wall); top.position.set(s * 2.6, 4.0, -8); top.rotation.y = -s * Math.PI / 2; grp.add(top);
+    const win = new THREE.Mesh(new THREE.PlaneGeometry(30, 1.8), new THREE.MeshBasicMaterial({ map: skyTex(false) })); win.position.set(s * 2.62, 2.5, -8); win.rotation.y = -s * Math.PI / 2; grp.add(win);
+    for (let i = 0; i < 12; i++) { const z = 2 - i * 2.2; grp.add(box(1.4, 0.25, 0.9, std('#2a5ab8'), s * 1.5, 0.9, z)); grp.add(box(1.4, 1.2, 0.2, std('#2a5ab8'), s * 1.5, 1.5, z + 0.45)); grp.add(box(0.12, 0.8, 0.12, std('#888'), s * 1.5, 0.45, z)); }
+    for (let i = 0; i < 30; i++) { const tr = new THREE.Mesh(new THREE.BoxGeometry(0.2, 3 + (i % 3), 2), std(['#3a8a3a', '#c8a070', '#8ab0d0'][i % 3])); tr.position.set(s * 4.5, 2, 6 - i * 2); grp.add(tr); } }
+  const ceil = new THREE.Mesh(new THREE.PlaneGeometry(6, 30), std('#f0f0f0')); ceil.rotation.x = Math.PI / 2; ceil.position.set(0, 4.6, -8); grp.add(ceil);
+  for (let i = 0; i < 8; i++) grp.add(box(0.08, 4.6, 0.08, std('#f0c020', { metalness: 0.5, roughness: 0.3 }), 0.75, 2.3, 1 - i * 3.3)); grp.add(box(0.08, 0.08, 30, std('#f0c020'), 0.75, 4.2, -8));
+  const lamp = new THREE.PointLight('#ffffff', 30, 20); lamp.position.set(0, 4.2, 0); grp.add(lamp);
+}
+function beach(grp, o) {
+  const sandC = cvs(256, 256), g = sandC.getContext('2d'); g.fillStyle = '#f0d8a0'; g.fillRect(0, 0, 256, 256); for (let i = 0; i < 4000; i++) { g.fillStyle = rnd() < 0.5 ? 'rgba(180,140,80,.2)' : 'rgba(255,250,230,.3)'; g.fillRect(rnd() * 256, rnd() * 256, 2, 2); }
+  const sand = new THREE.Mesh(new THREE.PlaneGeometry(240, 240), new THREE.MeshStandardMaterial({ map: tex(sandC, [40, 40]), roughness: 1 })); sand.rotation.x = -Math.PI / 2; sand.receiveShadow = true; grp.add(sand);
+  const sea = new THREE.Mesh(new THREE.PlaneGeometry(400, 200), new THREE.MeshStandardMaterial({ color: '#2a9ad0', roughness: 0.2, metalness: 0.1 })); sea.rotation.x = -Math.PI / 2; sea.position.set(0, 0.03, -110); grp.add(sea); o.sea = sea;
+  const foam = new THREE.Mesh(new THREE.PlaneGeometry(400, 1.2), new THREE.MeshBasicMaterial({ color: '#ffffff' })); foam.rotation.x = -Math.PI / 2; foam.position.set(0, 0.04, -10.2); grp.add(foam); o.foam = foam;
+  for (const [x, z, s] of [[-5, -2, 1.2], [5.5, -4, 1.0], [-9, -7, 1.1], [9, 0, 1.3]]) { const tr = new THREE.Mesh(new THREE.CylinderGeometry(0.18 * s, 0.3 * s, 6 * s, 8), std('#8a6a3a')); tr.position.set(x, 3 * s, z); tr.rotation.z = 0.12; tr.castShadow = true; grp.add(tr); for (let k = 0; k < 7; k++) { const lf = new THREE.Mesh(new THREE.ConeGeometry(0.5 * s, 3.2 * s, 4), std('#3a9a3a', { flatShading: true })); lf.position.set(x + 0.4 * s, 6 * s, z); lf.rotation.set(Math.PI / 2 + 0.5, k * 0.9, 0); lf.translateY(1.4 * s); lf.castShadow = true; grp.add(lf); } }
+  const um = new THREE.Mesh(new THREE.ConeGeometry(1.8, 0.8, 16), std('#e8342e')); um.position.set(3, 3, -1); um.castShadow = true; grp.add(um); grp.add(box(0.08, 3, 0.08, std('#eee'), 3, 1.5, -1));
+}
 export function buildEnv(name) {
   seed = 11; const grp = new THREE.Group(); const o = { group: grp, fog: null, bg: null };
-  const night = name.endsWith('noite'), inside = name.startsWith('cozinha') || name === 'casa_fria' || name.startsWith('quarto') || name === 'escritorio', manha = name === 'manha';
+  const night = name.endsWith('noite'), inside = name.startsWith('cozinha') || name === 'casa_fria' || name.startsWith('quarto') || name === 'escritorio' || name === 'onibus', manha = name === 'manha';
   const sun = new THREE.DirectionalLight(night ? '#8aa0ff' : '#fff0cc', night ? 0.7 : 2.8); sun.position.set(-10, 16, 9); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -26, right: 26, top: 26, bottom: -26, near: 1, far: 80 }); sun.shadow.bias = -0.0005; sun.shadow.normalBias = 0.03; grp.add(sun, sun.target); o.sun = sun;
   if (inside) {
     const cold = name === 'casa_fria'; sun.intensity = cold ? 1.0 : (night ? 0.9 : 2.2); sun.color.set(cold ? '#b8c8ff' : night ? '#8a9aff' : '#ffe6b0'); o.sunFix = [-6, 9, 8];
     grp.add(new THREE.HemisphereLight(cold ? '#b0c0dc' : '#ffe8c8', cold ? '#404858' : '#7a5030', cold ? 0.7 : night ? 0.55 : 0.95)); o.bg = new THREE.Color('#201810');
     if (name.startsWith('quarto')) { const day = name === 'quarto_dia'; sun.intensity = day ? 2.4 : 1.3; sun.color.set(day ? '#fff0d0' : '#ffb888'); o.sunFix = [5, 9, 6]; bedroom(grp, name); }
+    else if (name === 'onibus') { sun.intensity = 1.6; o.sunFix = [-6, 9, 4]; bus(grp, o); }
     else if (name === 'escritorio') { sun.intensity = 1.8; sun.color.set('#ffffff'); o.sunFix = [-4, 10, 10]; office(grp); }
     else room(grp, o, name);
     o.fx = () => { }; return o;
@@ -94,6 +113,7 @@ export function buildEnv(name) {
   o.bg = skyTex(night); o.fog = new THREE.Fog(night ? '#1a2448' : '#efe0c4', 25, 95);
   if (manha) { const c = cvs(64, 512), g = c.getContext('2d'), gr = g.createLinearGradient(0, 0, 0, 512); gr.addColorStop(0, '#4a6ab8'); gr.addColorStop(0.45, '#f0a0a0'); gr.addColorStop(0.75, '#ffc880'); gr.addColorStop(1, '#ffe8b8'); g.fillStyle = gr; g.fillRect(0, 0, 64, 512); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; o.bg = t; o.fog = new THREE.Fog('#ffd8b0', 20, 90); sun.color.set('#ffc890'); sun.intensity = 2.2; o.sunLow = true;
     const sd = new THREE.Mesh(new THREE.CircleGeometry(4, 32), new THREE.MeshBasicMaterial({ color: '#fff0c0', fog: false })); sd.position.set(0, 7, -90); grp.add(sd); }
+  if (name === 'praia') { o.fog = new THREE.Fog('#d8ecf8', 40, 160); beach(grp, o); o.fx = t => { if (o.foam) o.foam.position.z = -10.2 + Math.sin(t * 1.2) * 0.4; }; return o; }
   const ground = new THREE.Mesh(new THREE.PlaneGeometry(240, 240), new THREE.MeshStandardMaterial({ map: tex(dirtTex(), [40, 40]), roughness: 1 })); ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; grp.add(ground);
   {
     const cols = ['#f3e4c4', '#bfe0e8', '#f2c6c0', '#f4dc8a', '#d8ecc0', '#f0d0a8'];
