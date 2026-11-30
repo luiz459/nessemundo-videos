@@ -19,3 +19,6 @@ BIA_PJ=dict(hair='long',hairColor='#4a2a18',shirt='#c8a8e8',stripes='#ece0f8',bu
 MAE_BIA=dict(hair='bun',hairColor='#8a8a8a',glasses=True,shirt='#6ab8a8',apron='#fff3d0',buttons=False,belt=False,pants='#4a8a7a',scale=0.95)
 PASS1=dict(hair='spiky',hairColor='#1a120e',shirt='#8a6ad8',pants='#2b3f6b',scale=0.94)
 PASS2=dict(hair='bald',hairColor='#ddd',mustache='walrus',mustacheColor='#ddd',shirt='#c87a3a',plaid='#8a4a1a',pants='#4a3a2a',scale=0.95)
+RAFA=dict(hair='short',hairColor='#1a120e',skin='#e8c8a4',shirt='#e8a040',buttons=False,belt=False,pants='#2b3f6b',scale=0.92)
+ATEND=dict(hair='bun',hairColor='#5a3420',headset=True,shirt='#2a5ab8',tie='#e8c040',pants='#2a2a40',scale=0.95)
+CIDA=dict(hair='bun',hairColor='#eeeeee',glasses=True,shirt='#b87ad8',buttons=False,belt=False,pants='#9a5ab8',scale=0.84)
