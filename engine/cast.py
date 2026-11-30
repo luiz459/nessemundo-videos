@@ -37,3 +37,6 @@ MAE_J=dict(hair='bun',hairColor='#9a9a9a',shirt='#6aa8e8',apron='#fff3d0',button
 BRUNO=dict(hair='short',hairColor='#6a4020',sideburns=True,shirt='#3a7a6a',buttons=False,belt=False,pants='#2a2a34',scale=0.94)
 GUS=dict(hair='short',hairColor='#1a120e',hat='cap',hatColor='#f07a2a',shirt='#f0f0f0',stripes='#e8342e',buttons=False,pants='#2b3f6b',scale=0.93)
 PEDRO=dict(hair='bald',hairColor='#5a3420',glasses=True,mustache='walrus',mustacheColor='#5a3420',shirt='#8ab848',pocket=True,pants='#3a3a3a',scale=0.97)
+LARI=dict(hair='long',hairColor='#1a120e',shirt='#ff8a6a',buttons=False,belt=False,pants='#3a3a5a',scale=0.9)
+IRMA=dict(hair='bun',hairColor='#a8502a',shirt='#6ac8e8',buttons=False,belt=False,pants='#2b3f6b',scale=0.88)
+CHEFE_L=dict(hair='short',hairColor='#9a9a9a',glasses=True,shirt='#cfe0f4',tie='#1a2a5a',pants='#2a2a3a',scale=1.0)

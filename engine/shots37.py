@@ -22,11 +22,11 @@ def chat(who, msgs):
     return dict(kind='phone', state='custom', body=b)
 def PH(t0, d, **k): d = dict(d); d.update(t0=t0, **k); return d
 J = lambda **s: A('j', JULIA, [0, 0.6], s=s)
-add(0.0, 'quarto_julia', ease='io', cam=cam([0, 2.1, 6.4], [0, 2.0, 5.2], [0, 1.6, 0.4]), dof=6,
+add(0.0, 'julia_quarto', ease='io', cam=cam([0, 2.1, 6.4], [0, 2.0, 5.2], [0, 1.6, 0.4]), dof=6,
     actors=[J(expr='worried', arms='phone', prop='phone')], ov=[tag(0.9, 'VISUALIZOU E NÃO RESPONDEU', y=300, cls='yel')])
 add(at('ficava'), 'role', cam=CLOSE(0.6), dof=10, punch=[1.2], shake=[1.2],
     actors=[A('c', CRUSH, [0, 0.6], s=dict(expr='surprise', ticks=2))], ov=[tag(1.2, '🔵 TRACINHO AZUL', y=1650, cls='blue')])
-add(at('a júlia'), 'quarto_julia', tr='whip', cam=cam([0, 2.0, 5.0], [0, 2.0, 4.8], [0, 1.6, 0.6]), dof=14, punch=[2.2],
+add(at('a júlia'), 'julia_quarto', tr='whip', cam=cam([0, 2.0, 5.0], [0, 2.0, 4.8], [0, 1.6, 0.6]), dof=14, punch=[2.2],
     actors=[J(expr='smile')], ov=[PH(0.4, chat('Crush 😍', [['oi, sumido 👀', True]]), y=860)])
 add(at('duas horas'), 'role', tr='whip', ease='io', cam=cam([0, 2.4, 9.0], [0, 2.2, 7.4], [0, 1.6, -1]), dof=3,
     actors=[A('a', AMIGA, [-1.8, -1.2], s=dict(expr='happy')), A('p', PASS1, [1.9, -1.4], s=dict(expr='smile', arms='cup', prop='cup')), A('c', CRUSH, [0, -0.4], s=dict(expr='neutral', ticks=2), pop=0.8)], ov=[tag(0.2, '⏰ 2 HORAS DEPOIS', y=280, cls='blue')])
@@ -48,19 +48,19 @@ add(at('o chefe'), 'coworking', tr='whip', cam=cam([0, 2.0, 5.0], [0, 2.0, 4.8],
 add(at('na segunda-feira'), 'coworking', ease='io', cam=cam([0, 2.4, 8.4], [0, 2.2, 7.0], [0, 1.6, -1]), dof=4,
     actors=[A('ch', CHEFA, [0, -1.6], s=dict(expr='angry', arms='hips')), A('p1', PASS1, [-2.0, -0.6], s=dict(expr='worried', ticks=2)), A('c2', COL2, [2.0, -0.7], s=dict(expr='worried', ticks=2)), A('c1', COL1, [-0.8, 0.0], s=dict(expr='surprise', ticks=2)), A('a', AMIGA, [0.9, 0.0], s=dict(expr='sad', ticks=2))],
     ov=[tag(0.3, 'SEGUNDA-FEIRA', y=280, cls='blue'), tag(1.8, '🔵 BANDO DE SMURFS', y=1650, cls='blue', rot=3)])
-add(at('mas a pior'), 'quarto_julia', tr='whip', cam=CLOSE(0.6), dof=9, punch=[1.1],
+add(at('mas a pior'), 'julia_quarto', tr='whip', cam=CLOSE(0.6), dof=9, punch=[1.1],
     actors=[J(expr='worried')], ov=[tag(1.1, 'A PIOR FOI A JÚLIA', y=1650, cls='red')])
-add(at('ela tinha'), 'quarto_julia', cam=cam([0, 2.0, 5.0], [0, 2.0, 4.8], [0, 1.6, 0.6]), dof=14, punch=[2.6],
+add(at('ela tinha'), 'julia_quarto', cam=cam([0, 2.0, 5.0], [0, 2.0, 4.8], [0, 1.6, 0.6]), dof=14, punch=[2.6],
     actors=[J(expr='sad')], ov=[PH(0.0, dict(kind='phone', state='custom', body='<div style="font-size:40px;color:#fff;font-weight:800;margin-bottom:30px">💬 Mãe ❤️</div><div style="background:#fff;border-radius:26px;margin:0 30px;padding:20px;font-size:40px;font-weight:700;color:#141010;text-align:left">Filha, tá tudo bem? Saudade 🥺</div><div style="color:#ffd23a;font-size:44px;font-weight:900;margin-top:40px">há 3 dias</div><div style="color:#9ad0ff;font-size:36px;margin-top:10px">✓✓ visualizada</div>'), y=880)])
 add(at('quando se'), 'banheiro', tr='whip', cam=cam([0, 2.1, 4.4], [0, 2.1, 3.6], [0, 2.0, -1.4]), dof=6, punch=[2.0], shake=[2.0],
     actors=[A('j', JULIA, [0, -1.4], s=dict(expr='surprise', ticks=1, tickBig=True))], ov=[tag(2.0, 'TRACINHO ENORME 😱', y=1650, cls='blue')])
-add(at('ela ligou'), 'quarto_julia', tr='whip', cam=cam([0.3, 1.95, 4.4], [0.3, 1.93, 3.9], [0.1, 1.82, 0.6]), dof=9,
+add(at('ela ligou'), 'julia_quarto', tr='whip', cam=cam([0.3, 1.95, 4.4], [0.3, 1.93, 3.9], [0.1, 1.82, 0.6]), dof=9,
     actors=[J(expr='cry', arms='phone', prop='phone', ticks=1, tickBig=True)], ov=[tag(0.3, '📞 LIGANDO PRA MÃE', y=300, cls='yel')])
 add(at('a mãe atendeu'), 'jantar', cam=cam([0, 1.95, 4.2], [0, 1.93, 3.7], [0, 1.82, 0.4]), dof=10,
     actors=[A('m', MAE_J, [0, 0.4], s=dict(expr='cry', mouth='smile', arms='phone', prop='phone'), talk=[[1.4, 4.2]])], ov=[dict(t0=2.4, kind='hearts')])
-add(at('naquele dia'), 'quarto_julia', tr='whip', cam=cam([0.6, 2.1, 6.0], [0.6, 2.05, 5.2], [0.6, 1.6, 0.4]), dof=8,
+add(at('naquele dia'), 'julia_quarto', tr='whip', cam=cam([0.6, 2.1, 6.0], [0.6, 2.05, 5.2], [0.6, 1.6, 0.4]), dof=8,
     actors=[A('j', JULIA, [1.0, 0.4], s=dict(expr='happy', arms='phone', prop='phone'))], ov=[dict(kind='checks', t0=0.2, x=540, y=1420, items=['Crush 😏', 'Chefe 💼', 'Mãe ❤️', 'Flor da tia 🌻'])])
-add(at('e percebeu'), 'quarto_julia', cam=CLOSE(0.6), dof=10, punch=[1.7],
+add(at('e percebeu'), 'julia_quarto', cam=CLOSE(0.6), dof=10, punch=[1.7],
     actors=[J(expr='closed', mouth='smile')], ov=[tag(1.7, '⏱️ 5 SEGUNDOS', y=300, cls='yel'), tag(3.2, 'O SILÊNCIO MARCA', y=1650, cls='blue', rot=3)])
 add(at('nesse mundo', 2), 'jantar', tr='whip', ease='io', cam=cam([0, 2.6, 9.0], [0, 2.4, 7.4], [0, 1.6, -0.8]), dof=4,
     actors=[A('m', MAE_J, [0.0, -1.6], s=dict(expr='love', arms='wave')), A('j', JULIA, [-1.0, -0.4], s=dict(expr='happy')), A('t', TIA, [1.2, -0.8], s=dict(expr='happy', arms='wave'), pop=0.5), A('p3', PRIMO3, [2.2, -0.2], s=dict(expr='happy'), pop=0.9)],
