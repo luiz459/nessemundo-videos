@@ -16,11 +16,11 @@ Regras do caderno:
 ## Hipóteses em teste
 | Hipótese | Evidência até agora | Como testar | Status |
 |---|---|---|---|
-| Começar o roteiro já na consequência absurda (formato do Ep33) segura mais | Ep33: 41,6% de retenção, a melhor da conta; a média geral é 25% | Repetir nos Ep35–39 e comparar a retenção | em teste |
+| Começar o roteiro já na consequência absurda (formato do Ep33) segura mais | Ep33: 41,6% e Ep34: 33,7% de retenção, contra média de 26,2%. Mas em segundos (24–26 s) ainda fica abaixo dos hits (30–37 s), e as views foram baixas (490 e 406) *(02/12)* | Repetir nos Ep35–39 e comparar a retenção | retenção confirmada em 2 vídeos; views ainda não |
 | A virada perto dos 25 s evita que o público saia | A retenção média cai antes de 1/3 do vídeo | Medir a retenção dos episódios que têm virada | em teste |
-| Pergunta que divide opiniões gera mais comentários que "Marca o amigo" | Ep33 teve 0 comentários e 0 compartilhamentos com "Marca o amigo" | Usar a pergunta sim/não nos próximos episódios | em teste |
+| Pergunta que divide opiniões gera mais comentários que "Marca o amigo" | Ep33 teve 0 comentários e 0 compartilhamentos com "Marca o amigo"; Ep34 (pergunta + "Marca a amiga") teve 1 comentário e 0 compartilhamentos *(02/12)* | Usar a pergunta sim/não nos próximos episódios | em teste |
 | Publicar à noite (19h–21h) rende mais que às 6h | Só 2 vídeos saíram à noite (média de 2.342 views); a mediana é parecida de madrugada (841) e de dia (881) | Mover 1 ou 2 episódios para as 19h | em teste (amostra pequena) |
-| Vídeos de 70 a 90 s rendem mais que vídeos acima de 100 s | Os hits têm 94–122 s, mas são muito emocionais; a correlação entre duração e views é 0,50 | Comparar os Ep35–39 (66–72 s) com os antigos | em teste |
+| Vídeos de 70 a 90 s rendem mais que vídeos acima de 100 s | Os hits têm 94–122 s; correlação duração × views 0,51. Abaixo de 80 s: média de 614 views (8 vídeos); 100 s ou mais: média de 3.651 (8 vídeos). Tempo assistido em segundos explica views (0,58) mais que retenção em % (0,25) *(02/12)* | Comparar os Ep35–39 (66–72 s) com os antigos | **evidência contra**: rebaixar se Ep35–36 também ficarem abaixo de 1.000 |
 
 ## Diário de observações
 ### 01/12
@@ -28,6 +28,13 @@ Regras do caderno:
 - Ep32 parou em 698 views (+7).
 - Ep34 saiu às 06:02 e ainda aparece com zero, pelo atraso do Buffer.
 - Os compartilhamentos estão em 0,12% das views. A conta quase não é compartilhada, e esse é o maior gargalo para viralizar.
+
+### 02/12
+- A conta ganhou +439 views em 24h; +406 vieram do Ep34 no primeiro dia (54 curtidas, 13,6% de engajamento, 33,7% de retenção).
+- Ep33 parou em 490 views (+0): confirma que o vídeo vive 1 dia.
+- Ep35 saiu às 06:04 e ainda aparece com zero, pelo atraso do Buffer.
+- Compartilhamentos seguem em 0,12% das views; Ep33 e Ep34 tiveram 0.
+- Os vídeos curtos novos (Ep33, Ep34, 28/11, 29/11; 63–74 s) somam média de 490 views; os de 100 s ou mais, 3.651.
 
 ## Plano da próxima semana
 *(Preenchido no domingo a partir das regras e hipóteses acima.)*
