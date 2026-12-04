@@ -11,6 +11,7 @@ Regras do caderno:
 - **Tema com emoção ou conflito social.** Relacionamento (média de 3.611 views), fábula "Nesse mundo" (2.798), dinheiro e justiça (2.237) e família (2.218) ganham de engenharia (1.955), curiosidade (838) e palavra do dia (780). O engajamento repete o padrão: 10–12% contra 3–4%. *(01/12, 29 vídeos)*
 - **Segurar a pessoa é o que dá views.** A correlação entre tempo médio assistido e views é 0,56. *(01/12)*
 - **Ficar acima de 60 s.** Todos os vídeos já cumprem isso, o que é bom para monetização. *(01/12)*
+- **Mirar 90–110 s de duração.** A hipótese "70–90 s rende mais" foi derrubada: Ep33–36 (63–72 s) fecharam o 1º dia com 490, 406, 439 e 397 views (média 436), todos abaixo de 1.000. Na fase "Nesse mundo", vídeos abaixo de 80 s têm média de 468 views (6), 80–100 s 2.479 (4), 100 s ou mais 3.544 (7). Correlação tempo assistido × views: 0,64 nessa fase. *(04/12)*
 - **O vídeo vive 1 ou 2 dias.** Depois de 48h o crescimento é praticamente zero (+0 a +8 views por dia). O primeiro dia decide tudo. *(01/12)*
 
 ## Hipóteses em teste
@@ -20,7 +21,6 @@ Regras do caderno:
 | A virada perto dos 25 s evita que o público saia | A retenção média cai antes de 1/3 do vídeo | Medir a retenção dos episódios que têm virada | em teste |
 | Pergunta que divide opiniões gera mais comentários que "Marca o amigo" | Ep33 teve 0 comentários e 0 compartilhamentos com "Marca o amigo"; Ep34 (pergunta + "Marca a amiga") teve 1 comentário e 0 compartilhamentos *(02/12)* | Usar a pergunta sim/não nos próximos episódios | em teste |
 | Publicar à noite (19h–21h) rende mais que às 6h | Só 2 vídeos saíram à noite (média de 2.342 views); a mediana é parecida de madrugada (841) e de dia (881) | Mover 1 ou 2 episódios para as 19h | em teste (amostra pequena) |
-| Vídeos de 70 a 90 s rendem mais que vídeos acima de 100 s | Os hits têm 94–122 s; correlação duração × views 0,51. Abaixo de 80 s: média de 614 views (8 vídeos); 100 s ou mais: média de 3.651 (8 vídeos). Tempo assistido em segundos explica views (0,58) mais que retenção em % (0,25) *(02/12)* | Comparar os Ep35–39 (66–72 s) com os antigos | **evidência contra**: Ep35 (72 s) fechou o 1º dia com 439 views. Na série, abaixo de 80 s: média de 481 views (5 vídeos); 100 s ou mais: 3.542 (7 vídeos); correlação tempo assistido × views 0,63 *(03/12)*. Se o Ep36 também ficar abaixo de 1.000, riscar e virar regra "mirar 90–110 s" |
 
 ## Diário de observações
 ### 01/12
@@ -43,6 +43,15 @@ Regras do caderno:
 - Um vídeo antigo de engenharia ("Você conseguiria planejar uma cidade?") ganhou +64 views: o TikTok ainda recomenda vídeos antigos de vez em quando.
 - Ep36 (cartão de crédito) saiu às 06:12 e ainda aparece com zero, pelo atraso do Buffer.
 - Compartilhamentos seguem em 0,13% das views na série; Ep33, Ep34 e Ep35 tiveram 0.
+
+### 04/12
+- A conta ganhou +427 views em 24h; +397 vieram do Ep36 (cartão de crédito) no primeiro dia (35 curtidas, 9,1% de engajamento, 31,0% de retenção, 0 comentários, 1 compartilhamento).
+- Ep36 é o pior 1º dia do formato curto (Ep33 490, Ep34 406, Ep35 439). Pela regra combinada em 03/12, a hipótese "70–90 s" foi riscada e virou a regra "mirar 90–110 s".
+- O engajamento do Ep36 (9,1%) caiu em relação a Ep33–35 (13–15%). Os 3 episódios de dinheiro em formato curto têm média de 418 views, contra 3.417 do "Justiça: pobres e ricos" (94 s).
+- "Marca o amigo/a amiga" segue sem gerar conversa: Ep33–36 somam 1 comentário e 1 compartilhamento em 1.745 views.
+- Ep35 parou em 446 (+7) e Ep34 em 410 (+0): o vídeo segue vivendo 1 dia.
+- Ep37 (vácuo no WhatsApp) saiu às 06:12 e ainda aparece com zero, pelo atraso do Buffer.
+- Ep38 (68 s) e Ep39 (66 s), já agendados, também são curtos: vão servir de confirmação, mas o próximo roteiro deve ter 90–110 s.
 
 ## Plano da próxima semana
 *(Preenchido no domingo a partir das regras e hipóteses acima.)*
