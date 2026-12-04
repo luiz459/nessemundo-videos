@@ -22,6 +22,16 @@ Regras do caderno:
 | Pergunta que divide opiniões gera mais comentários que "Marca o amigo" | Ep33 teve 0 comentários e 0 compartilhamentos com "Marca o amigo"; Ep34 (pergunta + "Marca a amiga") teve 1 comentário e 0 compartilhamentos *(02/12)* | Usar a pergunta sim/não nos próximos episódios | em teste |
 | Publicar à noite (19h–21h) rende mais que às 6h | Só 2 vídeos saíram à noite (média de 2.342 views); a mediana é parecida de madrugada (841) e de dia (881) | Mover 1 ou 2 episódios para as 19h | em teste (amostra pequena) |
 
+## Referências do nicho (coleta no TikTok em 04/12, 74 vídeos mapeados, 30 analisados a fundo)
+Fonte: relatório "NESSE MUNDO: padrões dos vencedores e 5 roteiros" (extensão Chrome, só leitura). A amostra vem de resultados de busca, sem retenção medida.
+- **Frame 0 com a regra do mundo em texto + um número ou objeto visível** (contador, R$ na cabeça, relógio). Aparece em quase todos os 27 vencedores; em ~metade há contador flutuante. Copiar o molde sem essa prova visual deu 1–2 mil views.
+- **Duração:** mediana de 113 s nos 29 vídeos com 500K+ views (14 entre 90–140 s). Os flops também têm ~110 s: a duração dá espaço para a virada, mas não basta sozinha. Evitar passar de ~3 min.
+- **Dinheiro e rotina só funcionam como regra do mundo com dilema moral.** Família, justiça, segredo e maternidade vencem.
+- **CTA:** nenhum vencedor usa "marca o amigo". Usam pergunta ("E a sua casa passa no teste?"), continuação ("Parte 2?") ou nada.
+- **Compartilhamento vem do conceito:** nome próprio no título, desafio, objeto-piada, série POV. Mediana da amostra: 0,26% (nossa: 0,13%). Meta: 0,3–0,5%.
+- **Ritmo:** um novo elemento visual a cada 8–12 s, legenda palavra a palavra, mini-virada antes de 30 s, virada maior em 75–80% do vídeo.
+- **Consistência:** @orbita.curtas tem 10 de 12 vídeos acima de 180K, todos com 1:59–2:23 e o mesmo formato com cartela. Séries numeradas (#1, #2…) dão motivo para voltar ao perfil.
+
 ## Diário de observações
 ### 01/12
 - A conta ganhou +519 views em 24h; +490 vieram do Ep33 no primeiro dia.
