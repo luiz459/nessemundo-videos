@@ -13,11 +13,12 @@ Regras do caderno:
 - **Ficar acima de 60 s.** Todos os vídeos já cumprem isso, o que é bom para monetização. *(01/12)*
 - **Mirar 90–110 s de duração.** A hipótese "70–90 s rende mais" foi derrubada: Ep33–36 (63–72 s) fecharam o 1º dia com 490, 406, 439 e 397 views (média 436), todos abaixo de 1.000. Na fase "Nesse mundo", vídeos abaixo de 80 s têm média de 468 views (6), 80–100 s 2.479 (4), 100 s ou mais 3.544 (7). Correlação tempo assistido × views: 0,64 nessa fase. *(04/12)*
 - **O vídeo vive 1 ou 2 dias.** Depois de 48h o crescimento é praticamente zero (+0 a +8 views por dia). O primeiro dia decide tudo. *(01/12)*
+  - *Exceção em 05/12:* Ep35 (Pix) ganhou +276 views no 3º dia (446 → 722) e +31 curtidas. Primeiro caso de "segunda onda". Se se repetir em outro vídeo, a regra vira "o 1º dia decide, mas um vídeo pode voltar a ser recomendado".
 
 ## Hipóteses em teste
 | Hipótese | Evidência até agora | Como testar | Status |
 |---|---|---|---|
-| Começar o roteiro já na consequência absurda (formato do Ep33) segura mais | Ep33: 41,6%, Ep34: 33,6%, Ep35: 30,3% de retenção, contra média de 28,3% da série. Em segundos (22–26 s) segue abaixo dos hits (35–41 s), e as views ficaram em 410–491 *(03/12)* | Repetir nos Ep36–39 e comparar a retenção | retenção em % confirmada em 3 vídeos, mas caindo a cada episódio; não converte em views |
+| Começar o roteiro já na consequência absurda (formato do Ep33) segura mais | Ep33: 41,6%, Ep34: 33,6%, Ep35: 30,3% de retenção, contra média de 28,3% da série. Em segundos (22–26 s) segue abaixo dos hits (35–41 s), e as views ficaram em 410–491 *(03/12)* | Repetir nos Ep36–39 e comparar a retenção | retenção em % alta (Ep37: 37,0%), mas **não converte em views**: na fase "Nesse mundo", a correlação retenção % × views é 0,09, e segundos assistidos × views é 0,63 *(05/12)*. O que conta é o tempo absoluto assistido |
 | A virada perto dos 25 s evita que o público saia | A retenção média cai antes de 1/3 do vídeo | Medir a retenção dos episódios que têm virada | em teste |
 | Pergunta que divide opiniões gera mais comentários que "Marca o amigo" | Ep33 teve 0 comentários e 0 compartilhamentos com "Marca o amigo"; Ep34 (pergunta + "Marca a amiga") teve 1 comentário e 0 compartilhamentos *(02/12)* | Usar a pergunta sim/não nos próximos episódios | em teste |
 | Publicar à noite (19h–21h) rende mais que às 6h | Só 2 vídeos saíram à noite (média de 2.342 views); a mediana é parecida de madrugada (841) e de dia (881) | Mover 1 ou 2 episódios para as 19h | em teste (amostra pequena) |
@@ -62,6 +63,14 @@ Fonte: relatório "NESSE MUNDO: padrões dos vencedores e 5 roteiros" (extensão
 - Ep35 parou em 446 (+7) e Ep34 em 410 (+0): o vídeo segue vivendo 1 dia.
 - Ep37 (vácuo no WhatsApp) saiu às 06:12 e ainda aparece com zero, pelo atraso do Buffer.
 - Ep38 (68 s) e Ep39 (66 s), já agendados, também são curtos: vão servir de confirmação, mas o próximo roteiro deve ter 90–110 s.
+
+### 05/12
+- A conta ganhou +684 views em 24h: +388 do Ep37 (vácuo no WhatsApp) no 1º dia e +276 do Ep35 (Pix), que voltou a crescer no 3º dia.
+- Ep37 teve o maior engajamento da série (17,3%; 67 curtidas) e 37,0% de retenção (25,8 s), mas o 1º dia mais fraco do formato curto (388 views) e 0 comentários e 0 compartilhamentos.
+- Formato curto (Ep33–37, 63–72 s): média de 482 views, 1 comentário e 1 compartilhamento em 2.410 views. Fábulas de 94 s ou mais: média de 3.545 views (7 vídeos de 100 s+).
+- Ep36 parou em 398 (+1), Ep34 em 410 (+0), Ep33 em 492 (+0).
+- Ep38 (celular respondendo o ex, 68 s) saiu às 06:00 e ainda aparece com zero, pelo atraso do Buffer.
+- A fila do Buffer só tem o Ep39 (06/12). O Ep40 (roteiro pronto, 07/12 às 19:00) ainda não está agendado.
 
 ## Plano da próxima semana
 *(Preenchido no domingo a partir das regras e hipóteses acima.)*
