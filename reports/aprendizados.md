@@ -72,5 +72,19 @@ Fonte: relatório "NESSE MUNDO: padrões dos vencedores e 5 roteiros" (extensão
 - Ep38 (celular respondendo o ex, 68 s) saiu às 06:00 e ainda aparece com zero, pelo atraso do Buffer.
 - A fila do Buffer só tem o Ep39 (06/12). O Ep40 (roteiro pronto, 07/12 às 19:00) ainda não está agendado.
 
-## Plano da próxima semana
-*(Preenchido no domingo a partir das regras e hipóteses acima.)*
+### 06/12
+- A conta ganhou +1.193 views em 24h (63.924 → 65.117): +1.003 do Ep38 (celular respondendo o ex) no 1º dia e +90 de um vídeo antigo de engenharia ("Você conseguiria planejar uma cidade?").
+- Ep38 teve o **melhor 1º dia do formato curto**: 1.003 views, 135 curtidas, 13,5% de engajamento e 28,5 s assistidos (42%), o maior tempo absoluto do formato curto. É o dobro da média de Ep33–37 (484). Tema relacionamento: reforça a regra "emoção/conflito social". Mesmo assim, segue abaixo da média dos vídeos de 100 s+ (3.547).
+- Ep38 teve 0 comentários e 0 compartilhamentos em 1.003 views. Ep33–38 com "Marca o amigo": 1 comentário e 1 compartilhamento em 3.421 views.
+- Ep37 parou em 390 (+2), Ep36 em 399 (+1), Ep35 em 725 (+3): a "segunda onda" do Ep35 não continuou.
+- Ep39 (redes sociais, 66 s) saiu às 06:00 de hoje e ainda aparece com zero, pelo atraso do Buffer.
+- **A fila do Buffer está vazia.** Ep40 (07/12 às 19:00) ainda não está agendado.
+
+## Plano da próxima semana (07–13/12, Ep40–46)
+*(Escrito em 06/12 a partir das regras e hipóteses acima; os roteiros estão em `roteiros/semana_2026-12-07.md`.)*
+1. **Agendar Ep40–46 no Buffer ainda hoje.** A fila está vazia; sem post amanhã, a série perde o ritmo diário.
+2. **Duração de 95–115 s em todos.** Na fase "Nesse mundo", os vídeos abaixo de 80 s têm média de 562 views (8), os de 100 s+ têm 3.547 (7). Tempo assistido × views: correlação 0,59; retenção % × views: −0,01.
+3. **Meta de tempo assistido: 30 s ou mais.** É a métrica que acompanha as views (hits: 36–41 s; Ep38: 28,5 s).
+4. **Sem "marca o amigo".** Testar a pergunta de escolha no fim e medir comentários (meta: 5 ou mais por vídeo) e compartilhamentos (meta: 0,3% das views; hoje a conta está em 0,13%).
+5. **Teste de horário:** 19:00 e 12:00 contra as 06:00 de Ep33–39. Só 1 vídeo da fase saiu à noite (Maternidade, 3.755 views).
+6. **Temas:** relacionamento, família, segredo e justiça. Dinheiro só com dilema moral (Ep34–36 curtos: média de 512 views).
