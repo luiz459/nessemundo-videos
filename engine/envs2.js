@@ -330,9 +330,40 @@ function lariRoom(grp, o) {
   bush(grp, 5.2, 1.4, -3.6, 0.6, 0.9, 300); grp.add(box(0.7, 0.7, 0.7, std('#ffffff'), 5.2, 0.35, -3.6));
   const l = new THREE.PointLight('#fff8f0', 34, 18); l.position.set(0, 6.2, 0.6); grp.add(l);
 }
+function tribunal(grp, o) {
+  roomShell(grp, '#c8a070', new THREE.MeshStandardMaterial({ map: woodTex(), roughness: 0.7 }), 18, 18, 8, '#e8d8b8');
+  const wd = std('#6a3e1e'), dk = std('#4a2a14');
+  for (let k = 0; k < 9; k++) grp.add(box(0.12, 3.2, 0.1, dk, -8 + k * 2, 1.6, -4.4));
+  grp.add(box(16, 0.18, 0.15, dk, 0, 3.2, -4.4));
+  grp.add(box(5.2, 2.4, 1.4, wd, 0, 1.2, -3.2), box(5.6, 0.2, 1.7, dk, 0, 2.5, -3.2), box(3.2, 1.4, 0.3, std('#7a1a1a'), 0, 4.0, -4.3));
+  const sg = new THREE.Mesh(new THREE.PlaneGeometry(3.0, 0.75), new THREE.MeshBasicMaterial({ map: signTex('TRIBUNAL', '#7a1a1a', '#ffd23a') })); sg.position.set(0, 5.4, -4.42); grp.add(sg);
+  for (const x of [-4.6, 4.6]) { grp.add(box(2.4, 1.2, 1.0, wd, x, 0.6, -1.8)); grp.add(box(2.6, 0.12, 1.2, dk, x, 1.25, -1.8)); }
+  for (let r = 0; r < 2; r++) grp.add(box(12, 0.9, 0.6, wd, 0, 0.45, 2.6 + r * 1.6));
+  grp.add(box(0.1, 4.5, 0.1, std('#ccc'), 5.6, 2.25, -3.9)); const fl = new THREE.Mesh(new THREE.PlaneGeometry(1.0, 0.7), std('#2a9a4a', { side: THREE.DoubleSide })); fl.position.set(6.1, 4.1, -3.9); grp.add(fl);
+  const l = new THREE.PointLight('#ffe8c0', 40, 20); l.position.set(0, 7, 1); grp.add(l);
+}
+function porao(grp, o) {
+  const c = cvs(256, 256), g = c.getContext('2d'); g.fillStyle = '#5a5048'; g.fillRect(0, 0, 256, 256); for (let y = 0; y < 8; y++) for (let x = 0; x < 4; x++) { g.fillStyle = `hsl(25,${8 + rnd() * 8}%,${28 + rnd() * 10}%)`; g.fillRect(x * 64 + (y % 2) * 32 + 3, y * 32 + 3, 58, 26); }
+  const wall = new THREE.MeshStandardMaterial({ map: tex(c, [5, 3]), roughness: 1 }); const back = new THREE.Mesh(new THREE.PlaneGeometry(18, 9), wall); back.position.set(0, 4.5, -4.5); grp.add(back);
+  for (const s of [-1, 1]) { const w = new THREE.Mesh(new THREE.PlaneGeometry(16, 9), wall); w.position.set(s * 7, 4.5, 3); w.rotation.y = -s * Math.PI / 2; grp.add(w); }
+  const fl = new THREE.Mesh(new THREE.PlaneGeometry(18, 18), std('#4a4038')); fl.rotation.x = -Math.PI / 2; fl.receiveShadow = true; grp.add(fl);
+  grp.add(box(1.6, 3.2, 1.4, std('#7a3a1a', { metalness: 0.5 }), 4.2, 1.6, -3.4), box(0.4, 3.5, 0.4, std('#555', { metalness: 0.6 }), 4.2, 4.8, -3.4));
+  for (let k = 0; k < 6; k++) grp.add(box(2.4, 0.25, 1.0, std('#6a4a2a'), -4.6, 0.3 + k * 0.62, 1.0 - k * 0.9));
+  const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.18, 16, 12), new THREE.MeshBasicMaterial({ color: '#ffe08a' })); bulb.position.set(0, 6.2, 0); grp.add(bulb);
+  const l = new THREE.PointLight('#ffc870', 26, 14); l.position.set(0, 6, 0.5); grp.add(l);
+}
+function hospital(grp, o) {
+  roomShell(grp, '#dff0ea', std('#cfd8d4'), 18, 18, 7.5, '#ffffff');
+  grp.add(box(16, 1.4, 0.1, std('#7ac8b0'), 0, 0.7, -4.4));
+  grp.add(box(3.6, 0.6, 1.8, std('#f4f4f4'), -2.6, 1.0, -3.0), box(3.8, 0.12, 2.0, std('#bbb', { metalness: 0.6 }), -2.6, 0.65, -3.0), box(0.9, 0.5, 1.6, std('#ffffff'), -4.0, 1.5, -3.0));
+  grp.add(box(0.08, 3.6, 0.08, std('#ccc', { metalness: 0.7 }), 0.2, 1.8, -3.6), box(0.5, 0.7, 0.2, std('#cfe8ff', { transparent: true, opacity: 0.8 }), 0.2, 3.4, -3.6));
+  grp.add(box(1.2, 0.9, 0.5, std('#333'), 2.4, 3.6, -4.2)); const sc = new THREE.Mesh(new THREE.PlaneGeometry(1.0, 0.7), new THREE.MeshBasicMaterial({ color: '#2a4a3a' })); sc.position.set(2.4, 3.6, -3.94); grp.add(sc);
+  const sg = new THREE.Mesh(new THREE.PlaneGeometry(3.2, 0.8), new THREE.MeshBasicMaterial({ map: signTex('HOSPITAL', '#ffffff', '#e8342e') })); sg.position.set(3.4, 5.6, -4.42); grp.add(sg);
+  const l = new THREE.PointLight('#ffffff', 36, 18); l.position.set(0, 6.8, 0.5); grp.add(l);
+}
 export function buildEnv(name) {
   seed = 11; const grp = new THREE.Group(); const o = { group: grp, fog: null, bg: null };
-  const night = name.endsWith('noite') || name.endsWith('chuva'), inside = ['sala_chefe', 'restaurante', 'lari_quarto', 'loft', 'boteco', 'varanda', 'gamer', 'lojagames', 'shopping', 'rodoviaria', 'role', 'jantar', 'coworking', 'banheiro', 'julia_quarto'].includes(name) || name.startsWith('apto') || name === 'callcenter' || name.startsWith('cozinha') || name === 'casa_fria' || name.startsWith('quarto') || name === 'escritorio' || name === 'onibus', manha = name === 'manha';
+  const night = name.endsWith('noite') || name.endsWith('chuva'), inside = ['sala_chefe', 'restaurante', 'lari_quarto', 'loft', 'boteco', 'varanda', 'gamer', 'lojagames', 'shopping', 'rodoviaria', 'role', 'jantar', 'coworking', 'banheiro', 'julia_quarto', 'tribunal', 'porao', 'hospital'].includes(name) || name.startsWith('apto') || name === 'callcenter' || name.startsWith('cozinha') || name === 'casa_fria' || name.startsWith('quarto') || name === 'escritorio' || name === 'onibus', manha = name === 'manha';
   const sun = new THREE.DirectionalLight(night ? '#8aa0ff' : '#fff0cc', night ? 0.7 : 2.8); sun.position.set(-10, 16, 9); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -26, right: 26, top: 26, bottom: -26, near: 1, far: 80 }); sun.shadow.bias = -0.0005; sun.shadow.normalBias = 0.03; grp.add(sun, sun.target); o.sun = sun;
   if (inside) {
     const cold = name === 'casa_fria'; sun.intensity = cold ? 1.0 : (night ? 0.9 : 2.2); sun.color.set(cold ? '#b8c8ff' : night ? '#8a9aff' : '#ffe6b0'); o.sunFix = [-6, 9, 8];
@@ -356,6 +387,9 @@ export function buildEnv(name) {
     else if (name === 'rodoviaria') { sun.intensity = 2.0; o.sunFix = [-4, 10, 9]; busStation(grp, o); }
     else if (name === 'callcenter') { sun.intensity = 1.6; o.sunFix = [-4, 10, 10]; callcenter(grp, o); }
     else if (name === 'onibus') { sun.intensity = 1.6; o.sunFix = [-6, 9, 4]; bus(grp, o); }
+    else if (name === 'tribunal') { sun.intensity = 1.6; o.sunFix = [-4, 10, 9]; tribunal(grp, o); }
+    else if (name === 'porao') { sun.intensity = 0.5; sun.color.set('#ffc890'); o.sunFix = [-4, 9, 7]; porao(grp, o); }
+    else if (name === 'hospital') { sun.intensity = 1.8; sun.color.set('#ffffff'); o.sunFix = [-4, 10, 9]; hospital(grp, o); }
     else if (name === 'escritorio') { sun.intensity = 1.8; sun.color.set('#ffffff'); o.sunFix = [-4, 10, 10]; office(grp); }
     else room(grp, o, name);
     o.fx = () => { }; return o;

@@ -22,4 +22,4 @@ async def render(shots, out, fps=30, port=8767, size=(1080, 1920)):
             print('shot done', sp.get('name'), msgs[:3], flush=True)
         ff.stdin.close(); ff.wait(); await b.close()
 if __name__ == '__main__':
-    spec = json.load(open(sys.argv[1])); asyncio.run(render(spec['shots'], sys.argv[2]))
+    spec = json.load(open(sys.argv[1])); asyncio.run(render(spec['shots'], sys.argv[2], port=int(sys.argv[3]) if len(sys.argv) > 3 else 8767))

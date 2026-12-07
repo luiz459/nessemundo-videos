@@ -68,7 +68,7 @@ window.frame = (t, sp) => {
   if (sp.trOut === 'whip' && sp.dur - t < 0.12) { const k = 1 - (sp.dur - t) / 0.12; wf = `url(#mb${Math.round(k * 6)})`; tx = -k * 260; }
   wrap.style.filter = wf; wrap.style.transform = `translateX(${tx}px) scale(${1 + Math.abs(tx) / 1200})`;
   let html = '';
-  for (const o of sp.ov || []) { if (t < o.t0) continue; const d = (t - o.t0) / 0.3, s = d < 1 ? (1.25 - 0.25 * d) * Math.min(1, d * 2.2) : 1;
+  for (const o of sp.ov || []) { if (t < o.t0 || (o.t1 != null && t >= o.t1)) continue; const d = (t - o.t0) / 0.3, s = d < 1 ? (1.25 - 0.25 * d) * Math.min(1, d * 2.2) : 1;
     if (o.kind === 'hearts') { for (let i = 0; i < 6; i++) { const tt = t - o.t0 - i * 0.18; if (tt < 0) continue; const x = 300 + ((i * 197) % 480), y = 1000 - tt * 260, w = 90 + (i % 3) * 30; html += `<div style="position:absolute;left:${x}px;top:${y}px;opacity:${Math.max(0, 1 - tt / 2.2)};transform:translate(-50%,-50%) scale(${Math.min(1, tt * 4)}) rotate(${Math.sin(tt * 3 + i) * 14}deg)">${HEART.replaceAll('W', w)}</div>`; } continue; }
     if (o.kind === 'phone') { const ring = o.state === 'ring' ? Math.sin(t * 50) * 7 : 0; const sc2 = s * (o.scale || 1);
       let body = `<div style="font-size:150px;font-weight:800;color:#fff;letter-spacing:-4px">${o.time || '06:00'}</div><div style="font-size:42px;color:#cde;margin-top:-10px">${o.label || 'ALARME'}</div>`;
@@ -81,8 +81,9 @@ window.frame = (t, sp) => {
     if (o.kind === 'checks') { let b = ''; o.items.forEach((it, k) => { const on = t - o.t0 > k * 0.45; b += `<div style="font-size:56px;font-weight:800;color:#141010;opacity:${on ? 1 : 0.25};margin:10px 0">${on ? '✅' : '⬜'} ${it}</div>`; }); html += `<div class="tag" style="left:${o.x || 540}px;top:${o.y || 420}px;transform:translate(-50%,-50%) scale(${s});text-align:left;padding:24px 40px">${b}</div>`; continue; }
     if (o.kind === 'receipt') { let b = `<div style="font-size:46px;font-weight:900;text-align:center;border-bottom:5px dashed #141010;padding-bottom:10px;margin-bottom:10px">EXTRATO</div>`; o.items.forEach((it, k) => { const on = t - o.t0 > k * 0.25; b += `<div style="display:flex;justify-content:space-between;gap:40px;font-size:42px;font-weight:700;opacity:${on ? 1 : 0}"><span>${it[0]}</span><span style="color:#d81e1e">-R$ ${it[1]}</span></div>`; }); html += `<div class="tag" style="left:${o.x || 540}px;top:${o.y || 480}px;transform:translate(-50%,-50%) scale(${s}) rotate(2deg);font-family:'Courier New',monospace;padding:28px 40px;border-radius:8px;background:#fffdf4">${b}</div>`; continue; }
     if (o.kind === 'rain') { let l = ''; for (let i = 0; i < 140; i++) { const x = (i * 97.3) % 1180 - 50, sp = 1400 + (i % 7) * 120, y = ((t * sp + i * 311) % 2100) - 100; l += `<line x1="${x}" y1="${y}" x2="${x - 14}" y2="${y + 60}" stroke="rgba(200,220,255,${0.35 + (i % 3) * 0.15})" stroke-width="${3 + (i % 3)}"/>`; } html += `<svg style="position:absolute;left:0;top:0" width="1080" height="1920">${l}</svg>`; continue; }
+    if (o.kind === 'raw') { html += `<div style="position:absolute;left:${o.x}px;top:${o.y}px;transform:translate(-50%,-50%) scale(${s})">${o.html}</div>`; continue; }
     if (o.kind === 'zzz') { for (let k = 0; k < 3; k++) { const tt = (t - o.t0 + k * 0.6) % 1.8; html += `<div style="position:absolute;left:${o.x + tt * 60 + k * 20}px;top:${o.y - tt * 160}px;font-size:${60 + k * 22}px;font-weight:900;color:#fff;-webkit-text-stroke:5px #141010;opacity:${1 - tt / 1.8}">Z</div>`; } continue; }
-    html += `<div class="tag ${o.cls || ''}" style="left:${o.x}px;top:${o.y}px;transform:translate(-50%,-50%) scale(${s}) rotate(${o.rot || 0}deg)">${o.html}</div>`; }
+    html += `<div class="tag ${o.cls || ''}" style="${o.bg ? 'background:' + o.bg + ';' : ''}left:${o.x}px;top:${o.y}px;transform:translate(-50%,-50%) scale(${s}) rotate(${o.rot || 0}deg)">${o.html}</div>`; }
   document.getElementById('ov').innerHTML = html;
 };
 window.ready = true;
