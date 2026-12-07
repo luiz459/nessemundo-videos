@@ -80,6 +80,13 @@ Fonte: relatório "NESSE MUNDO: padrões dos vencedores e 5 roteiros" (extensão
 - Ep39 (redes sociais, 66 s) saiu às 06:00 de hoje e ainda aparece com zero, pelo atraso do Buffer.
 - **A fila do Buffer está vazia.** Ep40 (07/12 às 19:00) ainda não está agendado.
 
+### 07/12
+- A conta ganhou +589 views em 24h (65.117 → 65.706): +544 do Ep39 (redes sociais, 66 s) e +23 do Ep36 (cartão), que voltou a crescer no 4º dia (399 → 422).
+- Ep39 tem 544 views, 63 curtidas, 11,8% de engajamento, 21,9 s assistidos (33,2%), 0 comentários e 1 compartilhamento. O dado do Buffer é de 06/12 às 22:43, ~17h depois da postagem, então o 1º dia ainda não fechou. Já é o 2º melhor 1º dia do formato curto (Ep38 1.003; Ep33–37 388–490).
+- Formato curto fechado (Ep33–39, 63–72 s, 7 vídeos): média de 570 views, 1 comentário e 2 compartilhamentos em 3.991 views. Vídeos de 100 s+: média de 3.548 views (7). Tempo assistido × views: 0,59; retenção % × views: −0,03.
+- Ep38 parou em 1.004 (+1), Ep37 em 390 (+0), Ep35 em 727 (+2).
+- A fila está cheia: Ep40–46 agendados (96–110 s, horários 19:00 e 12:00, sem "marca o amigo"). Hoje começa o teste de duração longa e de horário: Ep40 sai às 19:00.
+
 ## Plano da próxima semana (07–13/12, Ep40–46)
 *(Escrito em 06/12 a partir das regras e hipóteses acima; os roteiros estão em `roteiros/semana_2026-12-07.md`.)*
 1. **Agendar Ep40–46 no Buffer ainda hoje.** A fila está vazia; sem post amanhã, a série perde o ritmo diário.
