@@ -87,6 +87,13 @@ Fonte: relatório "NESSE MUNDO: padrões dos vencedores e 5 roteiros" (extensão
 - Ep38 parou em 1.004 (+1), Ep37 em 390 (+0), Ep35 em 727 (+2).
 - A fila está cheia: Ep40–46 agendados (96–110 s, horários 19:00 e 12:00, sem "marca o amigo"). Hoje começa o teste de duração longa e de horário: Ep40 sai às 19:00.
 
+### 08/12
+- A conta ganhou +531 views em 24h (65.706 → 66.237): +518 do Ep40 (mãe com 1.204 "tô bem", 109 s, 19:03) e +13 espalhados (Ep36 +3, Ep37 +3, Ep39 +2, Maternidade +2).
+- Ep40 chegou a 518 views, 68 curtidas, 13,1% de engajamento e **30,6 s assistidos** (28%) em apenas ~2h40 (dado do Buffer de 07/12 às 21:44). É o 1º vídeo desde 16/11 a bater a meta de 30 s. Para comparar: Ep39 tinha 544 com ~17h. O ritmo inicial é o melhor desde o formato curto, mas o 1º dia só fecha no dado de amanhã.
+- Ep40 ainda tem 0 comentários e 0 compartilhamentos: a pergunta "Quantos 'tô bem'…" é aberta e difícil de responder em uma palavra.
+- Ep39 parou em 546 (+2), Ep38 em 1.004 (+0): confirma de novo a regra "o vídeo vive 1 dia".
+- Ep41 (dívida no braço, 110 s) sai hoje às 12:00: primeiro teste do horário do almoço.
+
 ## Plano da próxima semana (07–13/12, Ep40–46)
 *(Escrito em 06/12 a partir das regras e hipóteses acima; os roteiros estão em `roteiros/semana_2026-12-07.md`.)*
 1. **Agendar Ep40–46 no Buffer ainda hoje.** A fila está vazia; sem post amanhã, a série perde o ritmo diário.
