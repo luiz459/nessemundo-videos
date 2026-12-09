@@ -94,6 +94,14 @@ Fonte: relatório "NESSE MUNDO: padrões dos vencedores e 5 roteiros" (extensão
 - Ep39 parou em 546 (+2), Ep38 em 1.004 (+0): confirma de novo a regra "o vídeo vive 1 dia".
 - Ep41 (dívida no braço, 110 s) sai hoje às 12:00: primeiro teste do horário do almoço.
 
+### 09/12
+- A conta ganhou +1.322 views em 24h (66.237 → 67.559): +828 do Ep41 (dívida no braço, 12:04) e +478 do Ep40, que fechou o 1º dia (~26h). Vídeos antigos somaram só +16.
+- Ep40 fechou o 1º dia com **996 views, 121 curtidas e 32,3 s assistidos** (29,6%): é o maior tempo assistido desde 16/11 ("Nesse mundo!!", 37,1 s) e confirma a meta de 30 s. Mesmo assim, ficou no nível do Ep38 (1.005) e abaixo dos hits de 100 s+ (média de 3.230 com Ep40 incluído).
+- Ep41 tem 828 views em ~8h40 (dado do Buffer de 08/12 às 20:46), ritmo acima do Ep40, mas **retenção baixa: 19,9 s (18,0%)**, a pior desde 28/11, e engajamento de 8,0%. Teve os primeiros 2 comentários desde Ep34: a pergunta de escolha ("contaria ou esconderia?") gerou conversa, o "tô bem" aberto do Ep40 não (0).
+- Ep40–41 seguem com 0 compartilhamentos. Na fase "Nesse mundo" são 50 em 41.692 views (0,12%).
+- Fase "Nesse mundo" atualizada: tempo assistido × views 0,58; duração × views 0,53; retenção % × views 0,12. Vídeos de 100 s+ (8): média de 3.230 views e 31,3 s; abaixo de 80 s (9): 565 views e 20,6 s.
+- Ep42 (pedra no bolso, 110 s) sai hoje às 19:00.
+
 ## Plano da próxima semana (07–13/12, Ep40–46)
 *(Escrito em 06/12 a partir das regras e hipóteses acima; os roteiros estão em `roteiros/semana_2026-12-07.md`.)*
 1. **Agendar Ep40–46 no Buffer ainda hoje.** A fila está vazia; sem post amanhã, a série perde o ritmo diário.
