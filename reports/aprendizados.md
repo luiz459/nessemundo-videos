@@ -102,6 +102,16 @@ Fonte: relatório "NESSE MUNDO: padrões dos vencedores e 5 roteiros" (extensão
 - Fase "Nesse mundo" atualizada: tempo assistido × views 0,58; duração × views 0,53; retenção % × views 0,12. Vídeos de 100 s+ (8): média de 3.230 views e 31,3 s; abaixo de 80 s (9): 565 views e 20,6 s.
 - Ep42 (pedra no bolso, 110 s) sai hoje às 19:00.
 
+### 10/12
+- A conta ganhou +546 views em 24h (67.559 → 68.105): +357 do Ep42 (pedra no bolso, 19:03), +81 do vídeo antigo "Você conseguiria planejar uma cidade?" (terceira volta: 03/12, 06/12, 10/12), +63 do Ep41 e +14 de "como construir uma lareira".
+- Ep41 fechou o 1º dia (~34h) com **891 views**, 65 curtidas, 7,5% de engajamento e 20,1 s assistidos (18,2%). Ep40 fechou com 996 e 32,3 s.
+- Ep42 tem 357 views em ~2h45 (dado do Buffer de 09/12 às 21:49), contra 518 do Ep40 no mesmo ponto. Retenção de novo baixa: 20,5 s (18,6%). Engajamento bom (12,3%) e 1 compartilhamento.
+- **Duração longa sozinha não basta, de novo:** Ep40–41 (109–110 s) têm média de 944 views, contra 2.971 da média de 100 s+ na fase. O que separa Ep40 dos outros dois é o tempo assistido (32 s contra 20 s). Os dois episódios de "pai" (Ep41, Ep42) perdem o público cedo; o de "mãe" segura.
+- Comentários: Ep41 (pergunta de escolha) 2; Ep40 (pergunta aberta) 0; Ep42 (pergunta aberta "quantas pedras…") 0 até agora. Reforça a hipótese da pergunta de escolha. Ep43 usa "1 sim, 2 não": é o teste direto.
+- Compartilhamentos na fase "Nesse mundo": 51 em 42.127 views (0,12%), sem mudança.
+- Fase "Nesse mundo" (22 vídeos, sem Ep42): tempo assistido × views 0,58; duração × views 0,54; retenção % × views 0,12.
+- Ep43 (contador do namoro, 96 s, relacionamento) sai hoje às 12:00. A fila termina no Ep46 (13/12); nada agendado a partir de 14/12.
+
 ## Plano da próxima semana (07–13/12, Ep40–46)
 *(Escrito em 06/12 a partir das regras e hipóteses acima; os roteiros estão em `roteiros/semana_2026-12-07.md`.)*
 1. **Agendar Ep40–46 no Buffer ainda hoje.** A fila está vazia; sem post amanhã, a série perde o ritmo diário.
