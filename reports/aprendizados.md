@@ -112,6 +112,16 @@ Fonte: relatório "NESSE MUNDO: padrões dos vencedores e 5 roteiros" (extensão
 - Fase "Nesse mundo" (22 vídeos, sem Ep42): tempo assistido × views 0,58; duração × views 0,54; retenção % × views 0,12.
 - Ep43 (contador do namoro, 96 s, relacionamento) sai hoje às 12:00. A fila termina no Ep46 (13/12); nada agendado a partir de 14/12.
 
+### 11/12
+- A conta ganhou +1.862 views em 24h (68.105 → 69.967): +1.632 do Ep43 (contador do namoro, 12:17), +215 do Ep42, que fechou o 1º dia, e só +15 nos vídeos antigos.
+- **Ep43 é o melhor arranque da série desde 27/11:** 1.632 views em ~6h30 (dado do Buffer de 10/12 às 18:48), 224 curtidas, 14,5% de engajamento, **34,0 s assistidos** (35,5%) e **10 compartilhamentos (0,61% das views)**, o 1º vídeo da fase a bater a meta de 0,3–0,5%. Já passou o 1º dia fechado de todos os vídeos desde 28/11 (máx. anterior: Ep38, 1.006).
+- O que Ep43 tem e Ep41–42 não: tema relacionamento, 96 s (não 110), e tempo assistido acima de 30 s. Relacionamento é o tema com maior tempo assistido da fase (média de 33,0 s em 3 vídeos).
+- A pergunta "1 sim, 2 não" deu só 2 comentários (0,12% das views), igual ao Ep41. A hipótese "pergunta de escolha gera conversa" ainda não se confirma; o que o Ep43 gerou foi compartilhamento, que vem do conceito (contador visível), como as referências do nicho previam.
+- Ep42 (pedra no bolso) fechou o 1º dia (~24h) com 572 views e 24,9 s. Os dois episódios de "pai" (Ep41 894, Ep42 572) somam média de 733 views; os de mãe/relacionamento de 96–110 s (Ep40, Ep43) estão em 1.314 com o Ep43 ainda incompleto.
+- Horário (amostra pequena): 12:00 → Ep41 894 e Ep43 1.632 (parcial); 19:00 → Ep40 996 e Ep42 572; 06:00 → Ep33–39 média de 572.
+- Fase "Nesse mundo" (22 vídeos com 1º dia fechado): tempo assistido × views 0,59; duração × views 0,54; retenção % × views 0,19. Compartilhamentos: 61 em 43.989 views (0,14%, subiu de 0,12% só pelo Ep43).
+- Ep44 (relógio da mentira, 110 s) sai hoje às 19:00. Ep44 e Ep46 têm "pai" no centro da história: bom teste para saber se o problema foi o tema ou o roteiro. A fila termina em 13/12.
+
 ## Plano da próxima semana (07–13/12, Ep40–46)
 *(Escrito em 06/12 a partir das regras e hipóteses acima; os roteiros estão em `roteiros/semana_2026-12-07.md`.)*
 1. **Agendar Ep40–46 no Buffer ainda hoje.** A fila está vazia; sem post amanhã, a série perde o ritmo diário.
