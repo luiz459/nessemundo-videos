@@ -20,8 +20,9 @@ Regras do caderno:
 |---|---|---|---|
 | Começar o roteiro já na consequência absurda (formato do Ep33) segura mais | Ep33: 41,6%, Ep34: 33,6%, Ep35: 30,3% de retenção, contra média de 28,3% da série. Em segundos (22–26 s) segue abaixo dos hits (35–41 s), e as views ficaram em 410–491 *(03/12)* | Repetir nos Ep36–39 e comparar a retenção | retenção em % alta (Ep37: 37,0%), mas **não converte em views**: na fase "Nesse mundo", a correlação retenção % × views é 0,09, e segundos assistidos × views é 0,63 *(05/12)*. O que conta é o tempo absoluto assistido |
 | A virada perto dos 25 s evita que o público saia | A retenção média cai antes de 1/3 do vídeo | Medir a retenção dos episódios que têm virada | em teste |
-| Pergunta que divide opiniões gera mais comentários que "Marca o amigo" | Ep33 teve 0 comentários e 0 compartilhamentos com "Marca o amigo"; Ep34 (pergunta + "Marca a amiga") teve 1 comentário e 0 compartilhamentos *(02/12)* | Usar a pergunta sim/não nos próximos episódios | em teste |
-| Publicar à noite (19h–21h) rende mais que às 6h | Só 2 vídeos saíram à noite (média de 2.342 views); a mediana é parecida de madrugada (841) e de dia (881) | Mover 1 ou 2 episódios para as 19h | em teste (amostra pequena) |
+| Pergunta que divide opiniões gera mais comentários que "Marca o amigo" | Ep33 teve 0 comentários e 0 compartilhamentos com "Marca o amigo"; Ep34 (pergunta + "Marca a amiga") teve 1 comentário e 0 compartilhamentos *(02/12)* | Usar a pergunta sim/não nos próximos episódios | **enfraquecida:** Ep41 (escolha) 2 comentários; Ep43 ("1 sim, 2 não") 2 em 2.895 views (0,07%) *(12/12)*. Testar pergunta que peça uma opinião pessoal curta (ex.: "qual número apareceria no seu?") |
+| Publicar à noite (19h–21h) rende mais que às 6h | Só 2 vídeos saíram à noite (média de 2.342 views); a mediana é parecida de madrugada (841) e de dia (881) | Mover 1 ou 2 episódios para as 19h | **contrariada até agora:** 19:00 → Ep40 997, Ep42 574 (média 786); 12:00 → Ep41 897, Ep43 2.895 (média 1.896) *(12/12)*. Nova hipótese: 12:00 > 19:00. Ep45 (12:00) e Ep46 (19:00) testam |
+| Histórias centradas no pai rendem menos que as de mãe/relacionamento | Ep41 (897; 20,0 s) e Ep42 (574; 24,9 s) contra Ep40 mãe (997; 32,2 s) e Ep43 relacionamento (2.895; 31,8 s) *(12/12)* | Ep44 e Ep46 (pai no centro) | em teste: se Ep44 e Ep46 ficarem abaixo de 1.000, vira regra |
 
 ## Referências do nicho (coleta no TikTok em 04/12, 74 vídeos mapeados, 30 analisados a fundo)
 Fonte: relatório "NESSE MUNDO: padrões dos vencedores e 5 roteiros" (extensão Chrome, só leitura). A amostra vem de resultados de busca, sem retenção medida.
@@ -121,6 +122,17 @@ Fonte: relatório "NESSE MUNDO: padrões dos vencedores e 5 roteiros" (extensão
 - Horário (amostra pequena): 12:00 → Ep41 894 e Ep43 1.632 (parcial); 19:00 → Ep40 996 e Ep42 572; 06:00 → Ep33–39 média de 572.
 - Fase "Nesse mundo" (22 vídeos com 1º dia fechado): tempo assistido × views 0,59; duração × views 0,54; retenção % × views 0,19. Compartilhamentos: 61 em 43.989 views (0,14%, subiu de 0,12% só pelo Ep43).
 - Ep44 (relógio da mentira, 110 s) sai hoje às 19:00. Ep44 e Ep46 têm "pai" no centro da história: bom teste para saber se o problema foi o tema ou o roteiro. A fila termina em 13/12.
+
+### 12/12
+- A conta ganhou +1.281 views em 24h (69.967 → 71.248): +1.263 do Ep43 (contador do namoro) e só +18 em todos os outros vídeos juntos.
+- **Ep43 fechou o 1º dia (~29h) com 2.895 views**, 378 curtidas, 13,6% de engajamento, 31,8 s assistidos (33,2%) e **15 compartilhamentos (0,52%)**. É o melhor vídeo desde "Justiça: pobres e ricos" (27/11, 3.426) e quase 3x o melhor 1º dia de Ep33–42 (Ep40, 997). O tempo assistido caiu de 34,0 s para 31,8 s com a entrada de público mais frio, mas ficou acima da meta de 30 s.
+- Comentários do Ep43 seguem em 2 (0,07% das views): o "1 sim, 2 não" não gerou conversa. A hipótese "pergunta de escolha gera comentários" enfraquece.
+- Ep42 parou em 574 (+2), Ep41 em 897 (+3), Ep40 em 997 (+1): o vídeo vive 1 dia, de novo.
+- Tema na fase "Nesse mundo" (24 vídeos fechados): relacionamento tem média de 2.222 views, 30,4 s assistidos e 0,32% de compartilhamento; "pai" (Ep41–42) 736 views e 22,5 s; dinheiro 1.247 (mediana 576) e 18,6 s.
+- Horário (amostra pequena): 12:00 → Ep41 897 e Ep43 2.895 (média 1.896); 19:00 → Ep40 997 e Ep42 574 (média 786); 06:00 → Ep33–39 média de 573.
+- Vídeos com 30 s ou mais assistidos (5) têm média de 4.248 views; 25–30 s (6), 2.113; abaixo de 25 s (13), 873. Tempo assistido × views 0,60; duração × views 0,50; retenção % × views 0,24.
+- Ep44 (relógio da mentira, 19:04 de 11/12) ainda aparece com zero: saiu depois da última atualização do Buffer (11/12 às 17:49).
+- Ep45 (segredo da mãe, 104 s) sai hoje às 12:00 e Ep46 (irmãos, 103 s) amanhã às 19:00. **Nada agendado a partir de 14/12.**
 
 ## Plano da próxima semana (07–13/12, Ep40–46)
 *(Escrito em 06/12 a partir das regras e hipóteses acima; os roteiros estão em `roteiros/semana_2026-12-07.md`.)*
