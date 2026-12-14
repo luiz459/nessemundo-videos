@@ -145,6 +145,14 @@ Fonte: relatório "NESSE MUNDO: padrões dos vencedores e 5 roteiros" (extensão
 - Fase "Nesse mundo" (24 vídeos com 1º dia fechado): tempo assistido × views 0,62; duração × views 0,50; retenção % × views 0,30. Compartilhamentos: 66 em 45.300 views (0,15%).
 - Ep46 (irmãos/pai que errou, 103 s) sai hoje às 19:00. **Nada agendado a partir de 14/12.**
 
+### 14/12
+- A conta ganhou só +310 views em 24h (71.869 → 72.179): +211 do Ep45 (segredo da mãe), +50 do vídeo antigo "Você conseguiria planejar uma cidade?" (4ª volta), +20 do Ep43 e +14 de "como construir uma lareira". O Ep46 saiu às 19:04 de 13/12, depois da última atualização do Buffer (13/12 às 17:17), e ainda aparece com zero.
+- **Ep45 (mãe, 12:06) fechou o 1º dia (~29h) com 403 views**, 28 curtidas (7,0%), 0 comentários, 0 compartilhamentos e **14,4 s assistidos (13,9%)**, a pior retenção da fase "Nesse mundo". O tempo caiu de 21,0 s para 14,4 s quando o vídeo chegou a público mais frio. Mãe não salvou: Ep40 997 × Ep45 403. A diferença está na abertura: Ep45 é o único dos Ep40–46 cuja legenda não traz "Nesse mundo, …" e abre com CTA. Reforça a decisão "legenda e gancho começam pela regra do mundo".
+- Ep44 parou em 400 (+1), mesmo com 39,9 s assistidos: o caso de retenção alta sem distribuição continua sem explicação melhor que o tema (pai).
+- Horário fechado (3 × 3): 12:00 → Ep41 898, Ep43 2.939, Ep45 403 (média 1.413, mediana 898); 19:00 → Ep40 997, Ep42 576, Ep44 400 (média 658, mediana 576). A favor do 12:00, mas puxado só pelo Ep43.
+- Fase "Nesse mundo" (26 vídeos com 1º dia fechado, já com Ep44 e Ep45): tempo assistido × views 0,54; duração × views 0,45; retenção % × views 0,33. 30 s+ assistidos (6): média de 3.615 views; 25–30 s (4): 2.819; abaixo de 25 s (16): 823. Compartilhamentos: 66 em 46.133 views (0,14%).
+- **A fila do Buffer está vazia.** Ep47 (previsto para hoje às 12:00) e Ep48–53 estão prontos como assets, mas não agendados (aguardam aprovação do Luiz).
+
 ## Plano da próxima semana (07–13/12, Ep40–46)
 *(Escrito em 06/12 a partir das regras e hipóteses acima; os roteiros estão em `roteiros/semana_2026-12-07.md`.)*
 1. **Agendar Ep40–46 no Buffer ainda hoje.** A fila está vazia; sem post amanhã, a série perde o ritmo diário.
