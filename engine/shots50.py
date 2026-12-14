@@ -66,7 +66,7 @@ st = at('a lari largou'); E.add(st, 'apto_noite', cam=TWO(0.2), dof=6,
           B(0.0, '20%', t1=rel('cinquenta', st), sfx='none'), B(rel('cinquenta', st), '50%', sfx='chime', size=150), dict(t0=rel('cinquenta', st), kind='hearts')])
 st = at('nesse mundo a bateria'); E.add(st, 'apto', tr='whip', ease='io', cam=cam([0, 2.3, 7.8], [0, 2.1, 6.2], [0, 1.6, -0.4]), dof=4,
       actors=[La(dict(expr='happy', arms='hug'), [-0.45, 0.6]), Pe(dict(expr='happy', arms='hugL'), [0.5, 0.6])],
-      ov=[tag(rel('não carrega', st), '<div style="white-space:normal;width:760px;text-align:center">❌ NÃO CARREGA QUANDO ALGUÉM GANHA</div>', 540, 200, '', -2), tag(rel('carrega quando', st, 2), '<div style="white-space:normal;width:760px;text-align:center">✅ CARREGA QUANDO ALGUÉM DESISTE DE GANHAR</div>', 540, 400, 'green', 2), B(0.0, '50%', sfx='none'), dict(t0=0.4, kind='hearts')])
+      ov=[tag(rel('não carrega', st), '<div style="white-space:normal;width:760px;text-align:center">❌ NÃO CARREGA QUANDO ALGUÉM GANHA</div>', 540, 180, '', -2), tag(rel('carrega quando', st, 2), '<div style="white-space:normal;width:760px;text-align:center">✅ CARREGA QUANDO ALGUÉM DESISTE DE GANHAR</div>', 540, 470, 'green', 2), B(0.0, '50%', sfx='none'), dict(t0=0.4, kind='hearts')])
 st = at('na sua relação'); E.add(st, 'apto', cam=TWO(0.2), dof=6,
       actors=[La(dict(expr='smile', arms='wave'), [-0.5, 0.6]), Pe(dict(expr='smile', arms='wave'), [0.55, 0.6])],
       ov=[tag(0.1, '<div style="white-space:normal;width:780px;text-align:center;font-size:58px">QUEM PEDE DESCULPA PRIMEIRO NA SUA RELAÇÃO? EU OU ELE/ELA 👇</div>', 540, 300, 'yel', -2)])
