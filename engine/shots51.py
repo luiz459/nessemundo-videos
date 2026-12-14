@@ -67,10 +67,10 @@ st = at('ele pegou'); E.add(st, 'cidade_noite', tr='whip', cam=MED(0.4), dof=8,
 st = at('quando ele abraçou'); E.add(st, 'jantar', tr='whip', cam=TWO(0.2), dof=6, punch=[rel('quinze', st)], boom=[rel('quinze', st)],
       actors=[Vo(dict(expr='cry', arms='hug'), [-0.45, 0.6]), Ca(dict(expr='closed', arms='hugL'), [0.5, 0.6], ch=CA_P)],
       ov=[tag(0.2, '🤗 ABRAÇOU A VÓ', 540, 200, 'yel'), H(0.0, '2', t1=rel('dois', st), sfx='none'), H(rel('dois', st), '2', t1=rel('três', st)), H(rel('três', st), '3', t1=rel('nove', st)),
-          H(rel('nove', st), '9', t1=rel('quinze', st)), H(rel('quinze', st), '15', sfx='chime', size=74), dict(t0=rel('quinze', st), kind='hearts')])
+          H(rel('nove', st), '9', t1=rel('quinze', st)), H(rel('quinze', st), '15', sfx='chime', size=58), dict(t0=rel('quinze', st), kind='hearts')])
 st = at('nesse mundo quem'); E.add(st, 'jantar', tr='whip', ease='io', cam=cam([0, 2.4, 8.6], [0, 2.2, 7.2], [0, 1.6, -0.6]), dof=4,
       actors=[A('a', ANA, [-1.2, 0.6], s=dict(expr='happy', arms='wave')), Vo(dict(expr='happy', arms='hug'), [-0.35, 0.6]), Ca(dict(expr='happy', arms='hugL'), [0.45, 0.6], ch=CA_P), A('b', BETO, [1.25, 0.6], s=dict(expr='happy', arms='wave'))],
-      ov=[tag(rel('não é o tempo', st), 'NÃO É O TEMPO QUE DECIDE', 540, 200, '', -2), tag(rel('é quem aparece', st), 'É QUEM APARECE 🎄', 540, 340, 'green', 2), H(0.0, '15', sfx='none')])
+      ov=[tag(rel('não é o tempo', st), 'NÃO É O TEMPO QUE DECIDE', 540, 200, '', -2), tag(rel('é quem aparece', st), 'É QUEM APARECE 🎄', 540, 340, 'green', 2), H(0.0, '15', sfx='none', size=58)])
 st = at('esse ano você'); E.add(st, 'jantar', cam=MED(0.2), dof=8,
       actors=[Vo(dict(expr='smile', arms='wave'))],
       ov=[tag(0.1, '<div style="white-space:normal;width:780px;text-align:center;font-size:58px">ESSE ANO VOCÊ VAI PASSAR O NATAL COM A SUA AVÓ? SIM OU NÃO 👇</div>', 540, 300, 'yel', -2)])
