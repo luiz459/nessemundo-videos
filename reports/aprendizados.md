@@ -15,7 +15,7 @@ Regras do caderno:
 - **O vídeo vive 1 ou 2 dias.** Depois de 48h o crescimento é praticamente zero (+0 a +8 views por dia). O primeiro dia decide tudo. *(01/12)*
   - *Exceção em 05/12:* Ep35 (Pix) ganhou +276 views no 3º dia (446 → 722) e +31 curtidas. Primeiro caso de "segunda onda". Se se repetir em outro vídeo, a regra vira "o 1º dia decide, mas um vídeo pode voltar a ser recomendado".
 
-- **Pai como protagonista não viraliza.** Ep41 898, Ep42 574, Ep44 399 (média 624), contra 2.228 de relacionamento e 1.825 de mãe. Vale até para roteiro que segura (Ep44: 39,9 s assistidos). *(13/12, 3 vídeos)*
+- **Pai como protagonista não viraliza.** Ep41 898, Ep42 574, Ep44 399 (média 624), contra 2.228 de relacionamento e 1.825 de mãe. Vale até para roteiro que segura (Ep44: 39,9 s assistidos). *(13/12, 3 vídeos)* Reforçada em 15/12: Ep46 (irmãos + pai) 410 views; 4 vídeos, média de 571. *(15/12)*
 
 ## Hipóteses em teste
 | Hipótese | Evidência até agora | Como testar | Status |
@@ -152,6 +152,14 @@ Fonte: relatório "NESSE MUNDO: padrões dos vencedores e 5 roteiros" (extensão
 - Horário fechado (3 × 3): 12:00 → Ep41 898, Ep43 2.939, Ep45 403 (média 1.413, mediana 898); 19:00 → Ep40 997, Ep42 576, Ep44 400 (média 658, mediana 576). A favor do 12:00, mas puxado só pelo Ep43.
 - Fase "Nesse mundo" (26 vídeos com 1º dia fechado, já com Ep44 e Ep45): tempo assistido × views 0,54; duração × views 0,45; retenção % × views 0,33. 30 s+ assistidos (6): média de 3.615 views; 25–30 s (4): 2.819; abaixo de 25 s (16): 823. Compartilhamentos: 66 em 46.133 views (0,14%).
 - **A fila do Buffer está vazia.** Ep47 (previsto para hoje às 12:00) e Ep48–53 estão prontos como assets, mas não agendados (aguardam aprovação do Luiz).
+
+### 15/12
+- A conta ganhou +423 views em 24h (72.179 → 72.602): +410 do Ep46 (irmãos/pai que errou) e só +13 em todos os outros vídeos (Ep43 +5, Ep40 +3). Dado do Buffer de 14/12 às 14:52, ~20h depois da postagem do Ep46.
+- **Ep46 (19:04) tem 410 views em ~20h**, 37 curtidas (9,0%), 0 comentários, 0 compartilhamentos e 19,8 s assistidos (19,1%). Mesmo nível de Ep44 (400) e Ep45 (403). Legenda abria com pergunta e trazia "Nesse mundo, …" na 2ª linha, então a abertura não explica sozinha.
+- **4º episódio com o pai no centro abaixo de 1.000:** Ep41 899, Ep42 576, Ep44 400, Ep46 410 (média 571). Pai: 26,1 s assistidos em média e 0,04% de compartilhamento; relacionamento (5 vídeos da fase): 1.864 views e 0,30%.
+- Horário: 19:00 → Ep40 1.000, Ep42 576, Ep44 400, Ep46 410 (média 597, mediana 493); 12:00 → Ep41 899, Ep43 2.944, Ep45 403 (média 1.415). Segue a favor do 12:00, puxado pelo Ep43.
+- Fase "Nesse mundo" (27 vídeos, com Ep46 quase fechado): tempo assistido × views 0,54; duração × views 0,44; retenção % × views 0,34. 30 s+ assistidos (6): média de 3.617 views; 25–30 s (4): 2.819; abaixo de 25 s (17): 799. Compartilhamentos: 66 em 46.556 views (0,14%).
+- **2º dia seguido sem vídeo novo:** a fila do Buffer continua vazia. Ep47 (14/12) não saiu; Ep48 (previsto para hoje às 12:00) também não está agendado. Os últimos 4 vídeos ficaram em ~400 views cada; o Ep47–53 (molde do Ep43, sem pai) é o teste certo para sair dessa faixa.
 
 ## Plano da próxima semana (07–13/12, Ep40–46)
 *(Escrito em 06/12 a partir das regras e hipóteses acima; os roteiros estão em `roteiros/semana_2026-12-07.md`.)*
