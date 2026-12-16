@@ -161,6 +161,12 @@ Fonte: relatório "NESSE MUNDO: padrões dos vencedores e 5 roteiros" (extensão
 - Fase "Nesse mundo" (27 vídeos, com Ep46 quase fechado): tempo assistido × views 0,54; duração × views 0,44; retenção % × views 0,34. 30 s+ assistidos (6): média de 3.617 views; 25–30 s (4): 2.819; abaixo de 25 s (17): 799. Compartilhamentos: 66 em 46.556 views (0,14%).
 - **2º dia seguido sem vídeo novo:** a fila do Buffer continua vazia. Ep47 (14/12) não saiu; Ep48 (previsto para hoje às 12:00) também não está agendado. Os últimos 4 vídeos ficaram em ~400 views cada; o Ep47–53 (molde do Ep43, sem pai) é o teste certo para sair dessa faixa.
 
+### 16/12
+- A conta ganhou só **+14 views em 24h** (72.602 → 72.616): Ep46 +2, Ep44 +2, Ep43 +2, Maternidade +3, "Nesse mundo!!" +3, Ep45 +1, A sombra +1. É o menor ganho diário desde o início do histórico (30/11). Dado do Buffer mais recente: 15/12 às 13:53.
+- Ep46 (irmãos/pai que errou) fechou o 1º dia com **412 views**, 37 curtidas (9,0%), 0 comentários, 0 compartilhamentos e 19,7 s assistidos (19,1%). Pai no centro: Ep41 899, Ep42 576, Ep44 402, Ep46 412 (média 572).
+- **3º dia seguido sem vídeo novo** (último: Ep46, 13/12 às 19:04). A fila do Buffer segue vazia; Ep47–49 (14, 15 e 16/12) não saíram. Sem post novo, a conta fica parada: os vídeos antigos juntos rendem só +10 a +20 views por dia.
+- Fase "Nesse mundo" (27 vídeos fechados): tempo assistido × views 0,55; duração × views 0,44; retenção % × views 0,38. 30 s+ assistidos (6): média de 3.618 views; 25–30 s (4): 2.819; abaixo de 25 s (17): 799. Compartilhamentos: 66 em 46.570 views (0,14%).
+
 ## Plano da próxima semana (07–13/12, Ep40–46)
 *(Escrito em 06/12 a partir das regras e hipóteses acima; os roteiros estão em `roteiros/semana_2026-12-07.md`.)*
 1. **Agendar Ep40–46 no Buffer ainda hoje.** A fila está vazia; sem post amanhã, a série perde o ritmo diário.
