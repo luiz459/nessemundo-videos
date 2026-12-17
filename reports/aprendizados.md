@@ -167,6 +167,12 @@ Fonte: relatório "NESSE MUNDO: padrões dos vencedores e 5 roteiros" (extensão
 - **3º dia seguido sem vídeo novo** (último: Ep46, 13/12 às 19:04). A fila do Buffer segue vazia; Ep47–49 (14, 15 e 16/12) não saíram. Sem post novo, a conta fica parada: os vídeos antigos juntos rendem só +10 a +20 views por dia.
 - Fase "Nesse mundo" (27 vídeos fechados): tempo assistido × views 0,55; duração × views 0,44; retenção % × views 0,38. 30 s+ assistidos (6): média de 3.618 views; 25–30 s (4): 2.819; abaixo de 25 s (17): 799. Compartilhamentos: 66 em 46.570 views (0,14%).
 
+### 17/12
+- A conta ganhou só **+13 views em 24h** (72.616 → 72.629): Ep43 +5, "Maternidade" +3, Ep34 +2, Ep46/Ep36/Ep35 +1 cada. Novo recorde negativo. Dado do Buffer mais recente: 16/12 às 12:54.
+- **4º dia seguido sem vídeo novo** (último: Ep46, 13/12 às 19:04). A fila do Buffer segue vazia; Ep47–50 (14 a 17/12) não saíram, embora os roteiros e MP4 estejam prontos.
+- Ep33–46 (14 vídeos): 10.659 views (média 761, mediana 520), 5 comentários e 18 compartilhamentos (0,17%). Só o Ep43 (relacionamento, 2.951) passou de 1.006.
+- Série identificada pela legenda (22 vídeos com "#nessemundo"/"Nesse mundo"): 30 s+ assistidos (4) média de 3.650 views; 25–30 s (3) 2.226; abaixo de 25 s (15) 816. Tempo assistido × views 0,53; duração × views 0,41; retenção % × views 0,32.
+
 ## Plano da próxima semana (07–13/12, Ep40–46)
 *(Escrito em 06/12 a partir das regras e hipóteses acima; os roteiros estão em `roteiros/semana_2026-12-07.md`.)*
 1. **Agendar Ep40–46 no Buffer ainda hoje.** A fila está vazia; sem post amanhã, a série perde o ritmo diário.
