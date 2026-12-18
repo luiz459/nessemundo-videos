@@ -178,7 +178,7 @@ Fonte: relatório "NESSE MUNDO: padrões dos vencedores e 5 roteiros" (extensão
 - **5º dia seguido sem vídeo novo** (último: Ep46, 13/12 às 19:04). Fila vazia; Ep47–50 não saíram. O Ep51 (Natal) perde a validade depois de 24/12.
 - **Correção de método: o Buffer reduz o tempo assistido cerca de 1 a 2 semanas depois da postagem.** Aconteceu em 13 vídeos desde 22/11, com queda de 13% a 33% no tempo total (views não mudam). Hoje: Ep40 32,1 → 23,8 s; Ep41 20,0 → 17,0 s. Ep42–46 ainda não foram revisados. Causa desconhecida.
   - Não comparar vídeo novo (número inicial) com vídeo antigo (revisado). Comparar sempre pelo número inicial.
-  - No número inicial, 20 vídeos (17/11 excluído; de 18/11 a 13/12): 30 s+ (6) média de 2.373 views; abaixo de 25 s (12) 581. Correlação com views: 0,57. A meta de 30 s continua valendo, mas no número inicial.
+  - No número inicial, 20 vídeos (de 22/11 a 13/12): 30 s+ (6) média de 2.373 views; abaixo de 25 s (12) 581. Correlação com views: 0,57. A meta de 30 s continua valendo, mas no número inicial.
 - Série desde 13/11 (27 vídeos, números de hoje): tempo assistido × views 0,58; duração × views 0,44; retenção % × views 0,40. Compartilhamentos: 66 em 46.604 views (0,14%).
 
 ## Plano da próxima semana (07–13/12, Ep40–46)
