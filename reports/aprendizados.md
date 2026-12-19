@@ -181,6 +181,12 @@ Fonte: relatório "NESSE MUNDO: padrões dos vencedores e 5 roteiros" (extensão
   - No número inicial, 20 vídeos (de 22/11 a 13/12): 30 s+ (6) média de 2.373 views; abaixo de 25 s (12) 581. Correlação com views: 0,57. A meta de 30 s continua valendo, mas no número inicial.
 - Série desde 13/11 (27 vídeos, números de hoje): tempo assistido × views 0,58; duração × views 0,44; retenção % × views 0,40. Compartilhamentos: 66 em 46.604 views (0,14%).
 
+### 19/12
+- A conta ganhou só **+11 views em 24h** (72.777 → 72.788), novo recorde negativo: "A sombra" +2 e +1 em outros 9 vídeos, todos da série. Dado do Buffer mais recente: 18/12 às 10:56 (Brasília); vídeos até 18/11 são de 17/12.
+- **6º dia sem vídeo novo** (último: Ep46, 13/12 às 19:04). Fila vazia; Ep47–51 não saíram. O Ep51 (Natal) precisa sair até 24/12.
+- Nenhum tempo assistido foi revisado de forma relevante hoje; Ep42–46 seguem com o número inicial.
+- Série desde 13/11 (27 vídeos): 46.615 views, 66 compartilhamentos (0,14%), 28 comentários. Tempo assistido × views 0,58; duração × views 0,44; retenção % × views 0,40.
+
 ## Plano da próxima semana (07–13/12, Ep40–46)
 *(Escrito em 06/12 a partir das regras e hipóteses acima; os roteiros estão em `roteiros/semana_2026-12-07.md`.)*
 1. **Agendar Ep40–46 no Buffer ainda hoje.** A fila está vazia; sem post amanhã, a série perde o ritmo diário.
