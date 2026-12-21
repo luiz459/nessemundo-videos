@@ -193,6 +193,12 @@ Fonte: relatório "NESSE MUNDO: padrões dos vencedores e 5 roteiros" (extensão
 - Ep42 teve o tempo assistido revisado pelo Buffer (24,9 → 19,0 s, −24%) 10 dias depois da postagem, dentro do padrão descrito em 18/12. Ep43–46 seguem com o número inicial.
 - Série desde 13/11 (27 vídeos): 46.620 views, 66 compartilhamentos (0,14%), 28 comentários. Tempo assistido × views 0,59; duração × views 0,44; retenção % × views 0,41.
 
+### 21/12
+- A conta ganhou só **+12 views em 24h** (72.793 → 72.805): Ep46 +5, Ep44 +3, Ep43/Ep38/Ep34/Maternidade +1. Dado do Buffer mais recente: 21/12 às 07:59 (Brasília).
+- **8º dia sem vídeo novo** (último: Ep46, 13/12 às 19:04). Fila vazia; Ep47–53 seguem prontos e não agendados. Restam 3 dias para o Ep51 (Natal) sair até 24/12.
+- O Buffer revisou o tempo assistido de Ep43 (31,9 → 23,9 s, −25%) e Ep44 (39,5 → 24,2 s, −39%), 11 e 10 dias depois da postagem: mais 2 casos do padrão descrito em 18/12. Ep45–46 seguem com o número inicial.
+- Série desde 13/11 (27 vídeos): 46.632 views, 66 compartilhamentos (0,14%), 28 comentários. Tempo assistido × views 0,69; duração × views 0,44; retenção % × views 0,49 (números atuais, misturando revisados e iniciais).
+
 ## Plano da semana 20–26/12 (sugestão, aguarda aprovação do Luiz)
 *(Escrito em 20/12. Nenhum roteiro novo: Ep47–53 estão prontos e não foram ao ar, então o teste da semana passada continua em aberto.)*
 1. **Publicar Ep47–53, um por dia às 12:00:** 20/12 Ep47, 21/12 Ep53, 22/12 Ep50, 23/12 Ep51 (Natal), 24/12 Ep48, 25/12 Ep52, 26/12 Ep49. Relacionamento primeiro, porque Ep43 é o único de Ep33–46 acima de 1.006 views.
