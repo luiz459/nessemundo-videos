@@ -199,6 +199,12 @@ Fonte: relatório "NESSE MUNDO: padrões dos vencedores e 5 roteiros" (extensão
 - O Buffer revisou o tempo assistido de Ep43 (31,9 → 23,9 s, −25%) e Ep44 (39,5 → 24,2 s, −39%), 11 e 10 dias depois da postagem: mais 2 casos do padrão descrito em 18/12. Ep45–46 seguem com o número inicial.
 - Série desde 13/11 (27 vídeos): 46.632 views, 66 compartilhamentos (0,14%), 28 comentários. Tempo assistido × views 0,69; duração × views 0,44; retenção % × views 0,49 (números atuais, misturando revisados e iniciais).
 
+### 22/12
+- A conta ganhou **+122 views em 24h** (72.805 → 72.927): +69 do vídeo antigo "Você conseguiria planejar uma cidade?" (6ª volta: 03, 06, 10, 14, 18 e 22/12), +11 e +9 em dois vídeos de novembro; a série desde 13/11 ganhou só +16. Dado do Buffer mais recente: 22/12 às 07:00 (Brasília).
+- **9º dia sem vídeo novo** (último: Ep46, 13/12 às 19:04). Fila vazia; Ep47–53 seguem prontos e não agendados. O Ep51 (Natal) precisa sair hoje ou amanhã para fazer sentido.
+- O Buffer revisou o tempo assistido do Ep45 (14,2 → 10,2 s, −28%), 10 dias depois da postagem: mais um caso do padrão de 18/12. Só o Ep46 segue com o número inicial.
+- Série desde 13/11 (27 vídeos): 46.648 views, 66 compartilhamentos (0,14%), 29 comentários. Tempo assistido × views 0,69; duração × views 0,44; retenção % × views 0,48. Nenhum vídeo passa de 50% de retenção (média 23,1%).
+
 ## Plano da semana 20–26/12 (sugestão, aguarda aprovação do Luiz)
 *(Escrito em 20/12. Nenhum roteiro novo: Ep47–53 estão prontos e não foram ao ar, então o teste da semana passada continua em aberto.)*
 1. **Publicar Ep47–53, um por dia às 12:00:** 20/12 Ep47, 21/12 Ep53, 22/12 Ep50, 23/12 Ep51 (Natal), 24/12 Ep48, 25/12 Ep52, 26/12 Ep49. Relacionamento primeiro, porque Ep43 é o único de Ep33–46 acima de 1.006 views.
