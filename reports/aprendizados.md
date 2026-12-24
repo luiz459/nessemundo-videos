@@ -212,6 +212,12 @@ Fonte: relatório "NESSE MUNDO: padrões dos vencedores e 5 roteiros" (extensão
 - Ep33–46 (14 vídeos): 10.693 views (média 764, mediana 520), 5 comentários e 18 compartilhamentos (0,17%). Por tema: relacionamento 1.455 views e 0,34% de compartilhamento; mãe 705; pai 576; dinheiro 525; rotina/redes 520.
 - Série desde 13/11 (27 vídeos): 46.653 views, 66 compartilhamentos (0,14%), 29 comentários. Tempo assistido × views 0,69; duração × views 0,44; retenção % × views 0,48. Retenção média 22,9%; máxima 38,4%.
 
+### 24/12
+- A conta ganhou só **+17 views em 24h** (72.932 → 72.949): Ep43 +5, Ep45 +5, Ep46 +3, Ep44 +2, Ep41 +1, Ep37 +1. Nenhuma curtida, comentário ou compartilhamento novo. Dado do Buffer mais recente: 24/12 às 05:02 (Brasília).
+- **11º dia sem vídeo novo** (último: Ep46, 13/12 às 19:00). Fila vazia; Ep47–53 seguem prontos e não agendados. Hoje é o último dia em que o Ep51 (Natal) faz sentido.
+- Nenhuma revisão nova de tempo assistido (variações de no máximo 0,06 s).
+- Série desde 13/11 (27 vídeos): 46.670 views, 66 compartilhamentos (0,14%), 29 comentários. Tempo assistido × views 0,69; duração × views 0,44; retenção % × views 0,48. Retenção média 22,9%; máxima 38,4%.
+
 ## Plano da semana 20–26/12 (sugestão, aguarda aprovação do Luiz)
 *(Escrito em 20/12. Nenhum roteiro novo: Ep47–53 estão prontos e não foram ao ar, então o teste da semana passada continua em aberto.)*
 1. **Publicar Ep47–53, um por dia às 12:00:** 20/12 Ep47, 21/12 Ep53, 22/12 Ep50, 23/12 Ep51 (Natal), 24/12 Ep48, 25/12 Ep52, 26/12 Ep49. Relacionamento primeiro, porque Ep43 é o único de Ep33–46 acima de 1.006 views.
