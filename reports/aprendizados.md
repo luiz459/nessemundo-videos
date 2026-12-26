@@ -225,6 +225,11 @@ Fonte: relatório "NESSE MUNDO: padrões dos vencedores e 5 roteiros" (extensão
 - Ep33–46 por tema: relacionamento 1.984 views e 0,38% de compartilhamento (2 vídeos); mãe 710; pai 580; dinheiro 525; rotina/redes 482. Longos Ep40–46: média 957 views, 18,7 s assistidos (17,7%); curtos Ep33–39: 576 views, 17,5 s (25,6%).
 - Série desde 13/11 (27 vídeos): 46.688 views, 66 compartilhamentos (0,14%), 29 comentários. Tempo assistido × views 0,69; duração × views 0,44; retenção % × views 0,48. Retenção média 22,9%; máxima 38,4%.
 
+### 26/12
+- A conta ganhou **+184 views em 24h** (72.967 → 73.151) e +11 curtidas, mas 108 views e 8 curtidas são de um vídeo antigo de engenharia ("Você conseguiria planejar uma cidade?", 30/10: 4.873 → 4.981), parado desde 22/12; provavelmente é atraso do Buffer acumulado de vários dias, não uma segunda onda. Série "Nesse mundo": +55 (Os dois corações +25). Ep33–46: +6 no total. Nenhum comentário ou compartilhamento novo. Dado do Buffer mais recente: 26/12 às 03:04 (Brasília).
+- **13º dia sem vídeo novo** (último: Ep46, 13/12 às 19:00). Fila vazia. O plano da semana 20–26/12 não foi executado.
+- Série desde 13/11 (27 vídeos): 46.741 views, 66 compartilhamentos (0,14%), 29 comentários. Tempo assistido × views 0,69; duração × views 0,44; retenção % × views 0,48. Retenção média 22,9%; máxima 38,4%.
+
 ## Plano da semana 20–26/12 (sugestão, aguarda aprovação do Luiz)
 *(Escrito em 20/12. Nenhum roteiro novo: Ep47–53 estão prontos e não foram ao ar, então o teste da semana passada continua em aberto.)*
 1. **Publicar Ep47–53, um por dia às 12:00:** 20/12 Ep47, 21/12 Ep53, 22/12 Ep50, 23/12 Ep51 (Natal), 24/12 Ep48, 25/12 Ep52, 26/12 Ep49. Relacionamento primeiro, porque Ep43 é o único de Ep33–46 acima de 1.006 views.
